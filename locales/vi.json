@@ -111,7 +111,8 @@
         "people_to_follow_description": "Đây là một số tài khoản bạn có thể quan tâm và theo dõi. <a>Tại sao theo dõi?</a>",
         "view_all_platforms": "Xem tất cả các nền tảng",
         "intro": "<s>itch.io</s> là một cách đơn giản để tìm kiểm và chia sẻ các trò chơi indie trực tuyến miễn phí.",
-        "intro_cta": "<1>Thêm trò chơi của bạn</1> hoặc <2>Đọc các câu hỏi thường gặp</2>"
+        "intro_cta": "<1>Thêm trò chơi của bạn</1> hoặc <2>Đọc các câu hỏi thường gặp</2>",
+        "meta_description": "itch.io là một nơi cho phép bạn tìm kiếm, tải về, và phân phối các trò chơi indie trực tuyến một cách đơn giản. Dù bạn là một nhà phát triển muốn đăng tải trò chơi của mình hay chỉ là một ai đó muốn chơi thứ gì đó mới mẻ, itch.io sẽ đáp ứng nhu cầu của bạn."
     },
     "misc": {
         "accessibility_features": {
@@ -153,7 +154,7 @@
             "book": "Sách",
             "soundtrack": "Album & nhạc trò chơi",
             "assets": "Tài nguyên trò chơi",
-            "game_mod": "Tùy bản trò chơi"
+            "game_mod": "Bản mod trò chơi"
         },
         "multiplayer_features": {
             "server": "Nhiều người chơi sử dụng mạng máy chủ",
@@ -212,7 +213,8 @@
             "add_to_collection": "Thêm vào bộ sưu tập"
         },
         "lightboxes": {
-            "close": "Đóng"
+            "close": "Đóng",
+            "error_title": "Yêu cầu của bạn không thể hoàn tất"
         },
         "countdown": {
             "days": "ngày",
@@ -280,7 +282,7 @@
     "user_register": {
         "create_an_account_on_itchio": "Tạo một tài khoản trên itch.io",
         "register_form": {
-            "link_product": "Việc thanh toán <1>{{product}}</1> của bạn sẽ tự động liên kết đến tài khoản của bạn sau khi bạn đăng kí.",
+            "link_product": "Giao dịch mua <1>{{product}}</1> của bạn sẽ tự động liên kết với tài khoản của bạn sau khi bạn đăng kí.",
             "accept_tos": "Tôi chấp nhận <1>Điều khoản Dịch vụ</1>",
             "about_you": "Về bạn",
             "interest_gamer": "Tôi quan tâm đến việc chơi hoặc tải về các trò chơi trên itch.io",
