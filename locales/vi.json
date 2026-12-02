@@ -350,7 +350,8 @@
         "page_title": "Tải xuống ứng dụng",
         "meta_description": " itch, cách tốt nhất để tải xuống và chơi game indie. Tải xuống các trò chơi miễn phí và quản lý thư viện của bạn từ máy tính để bàn. Hiện đã có cho Windows, macOS và Linux.",
         "summary": "Ứng dụng itch.io, <s>itch</s>, cho phép bạn dễ dàng tải xuống và chạy các trò chơi và phần mềm từ itch.io. Tất cả các bản tải xuống của bạn được lưu giữ ở một nơi duy nhất và được cập nhật tự động. Truy cập các bộ sưu tập và giao dịch mua của bạn hoặc duyệt tìm các trò chơi mới qua trình duyệt trong ứng dụng.",
-        "languages_description": "Ứng dụng itch có sẵn cho hơn 20 ngôn ngữ, nhờ có cộng đồng itch.io! <a>Tìm hiểu thêm về việc phiên dịch</a>"
+        "languages_description": "Ứng dụng itch có sẵn cho hơn 20 ngôn ngữ, nhờ có cộng đồng itch.io! <a>Tìm hiểu thêm về việc phiên dịch</a>",
+        "browse_description": "Trên itch.io các nhà sáng tạo điều chỉnh diện mạo cho trang dự án của họ. Trình duyệt tích hợp cho phép bạn tải và cài đặt các trò chơi trong khi khám phá <a>những thiết kế trang độc nhất từ các nhà sáng tạo của chúng tôi</a>."
     },
     "game": {
         "get_access": "Bạn sẽ có quyền truy cập các tệp sau:",
