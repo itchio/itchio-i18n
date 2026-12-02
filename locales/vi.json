@@ -146,12 +146,12 @@
         },
         "classifications": {
             "game": "Trò chơi",
-            "physical_game": "Trò chơi đóng hộp",
+            "physical_game": "Trò chơi vật lí",
             "other": "Khác",
             "comic": "Truyện tranh",
             "tool": "Công cụ",
             "book": "Sách",
-            "soundtrack": "Nhạc trò chơi",
+            "soundtrack": "Album & nhạc trò chơi",
             "assets": "Tài nguyên trò chơi",
             "game_mod": "Tùy bản trò chơi"
         },
