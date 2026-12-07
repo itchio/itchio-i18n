@@ -86,6 +86,26 @@
         "doujinshi": "同人",
         "dogs": "狗",
         "dinosaurs": "恐龙",
-        "difficult": "困难"
+        "difficult": "困难",
+        "zombies": "僵尸",
+        "world-war-i": "一战",
+        "world-war-ii": "二战",
+        "word-game": "文字游戏",
+        "western": "西部",
+        "violent": "暴力",
+        "turn-based": "回合制",
+        "time-attack": "计时赛",
+        "tarot": "塔罗牌",
+        "strategy-rpg": "策略角色扮演游戏",
+        "souls-like": "类魂",
+        "simple": "简单",
+        "slice-of-life": "生活片段",
+        "shoot-em-up": "射击游戏",
+        "robots": "机器人",
+        "puzzle": "解谜",
+        "pirates": "海盗",
+        "prototype": "原型",
+        "perma-death": "永久死亡",
+        "painting": "绘画"
     }
 }
