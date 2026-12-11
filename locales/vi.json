@@ -103,7 +103,7 @@
             "community": "Cộng đồng"
         },
         "view_something_random": "Xem gì đó ngẫu nhiên",
-        "featured_jams": "Các jam đặc sắc",
+        "featured_jams": "Trò chơi nổi bật",
         "view_all_on_sale": "Xem tất cả đang giảm giá",
         "latest_featured_games": "Trò chơi nổi bật mới nhất",
         "filtering_platform": "Đang lọc tất cả các game cho {{platform_name}}",
@@ -135,7 +135,7 @@
             "gamepad": "Gamepad (bất kỳ)",
             "voice": "Điều khiển bằng giọng nói",
             "phone": "Điện thoại thông minh",
-            "dance_pad": "Dance pad"
+            "dance_pad": "Thảm nhảy"
         },
         "durations": {
             "seconds": "Một vài giây",
@@ -320,7 +320,8 @@
         "create_account_or_login": "<1>Tạo một tài khoản</1> <em>hoặc</em> <2>Đăng nhập</2>",
         "upload_or_dashboard": "<1>Đăng tải một trò chơi mới</1> <em>hoặc</em> <2>Đi đến bảng điều khiển</2>",
         "track_your_game_description": "Theo dõi các tab về cách mọi người xem trò chơi của bạn với phân tích chi tiết về lượt xem, lượt tải xuống và lượt mua. Bạn muốn chạy một chương trình khuyến mãi? Tạo khóa tải xuống để cung cấp cho mọi người quyền truy cập vào trò chơi của bạn.",
-        "design_your_games_page_description": "Tạo một trang tùy chỉnh cho trò chơi của bạn nơi mọi người mua hoặc tải xuống trò chơi của bạn. Bạn chọn màu sắc, phông chữ, hình ảnh và video. Bởi vì đó là trang trò chơi của bạn, bạn sẽ không tìm thấy bất kỳ thứ gì trên đó mà bạn không đặt ở đó."
+        "design_your_games_page_description": "Tạo một trang tùy chỉnh cho trò chơi của bạn nơi mọi người mua hoặc tải xuống trò chơi của bạn. Bạn chọn màu sắc, phông chữ, hình ảnh và video. Bởi vì đó là trang trò chơi của bạn, bạn sẽ không tìm thấy bất kỳ thứ gì trên đó mà bạn không đặt ở đó.",
+        "share_message": "itch.io là một cách đơn giản để phân phối các trò chơi độc lập của bạn trực tuyến miễn phí."
     },
     "search": {
         "view_all_tags": "Xem tất cả các nhãn",
