@@ -43,7 +43,8 @@
             "search_placeholder": "Cari game, lomba game, label, atau pembuat game",
             "upload_game": "Unggah Game",
             "sales": "Diskon",
-            "feed_unseen_count": "{{count}} kiriman baru"
+            "feed_unseen_count": "{{count}} kiriman baru",
+            "skip_to_main_content": "Lewati ke konten utama"
         },
         "footer": {
             "cookies": "Kuki",
@@ -362,7 +363,7 @@
             "write_your_comment": "Tulis komentar…"
         },
         "info_panel": {
-            "rating": "Rating",
+            "rating": "Penilaian",
             "singleplayer": "Singleplayer",
             "updated_at": "Diperbarui",
             "published_at": "Diterbitkan",
@@ -440,7 +441,7 @@
             "add_to_collection_short": "Koleksi",
             "comments": "Komentar",
             "community": "Komunitas",
-            "devlog": "Devlog",
+            "devlog": "Log Developer",
             "edit_your_rating": "Ubah rating-mu",
             "edit_rating": "Ubah Rating",
             "rate": "Nilai",
@@ -674,7 +675,8 @@
         "add_a_blurb": "Tuliskan promosi singkat",
         "edit_blurb": "Sunting teks promosi singkat",
         "blurb_author_says": "{{author}} mengatakan",
-        "remove_confirm": "Apa kamu yakin ingin menghapus ini dari koleksi"
+        "remove_confirm": "Apa kamu yakin ingin menghapus ini dari koleksi",
+        "edit_order": "Ubah urutan"
     },
     "browse": {
         "related_collections": "Koleksi serupa",
@@ -718,7 +720,8 @@
             "clear_filter": "Hapus penyaringan"
         },
         "filter_everything_else": "Sisanya",
-        "filter_group_player_count": "Jumlah pemain"
+        "filter_group_player_count": "Jumlah pemain",
+        "no_results_found": "Hasil tidak ditemukan"
     },
     "user_settings": {
         "navigation": {
@@ -746,7 +749,9 @@
             "api_keys": "API key",
             "oauth_applications": "Aplikasi OAuth",
             "thirdparty_analytics": "Analisis pihak-ketiga",
-            "delete_account": "Hapus Akun"
+            "delete_account": "Hapus Akun",
+            "security_header": "Keamanan",
+            "account_data_header": "Akun & data"
         },
         "profile": {
             "language_community_translation": "<s>itch.io diterjemahkan oleh anggota-anggota dari komunitas kami.</s> Beberapa bahasa mungkin baru diterjemahkan sebagian. Jika kamu ingin melihat itch.io dalam bahasa kamu, kamu dapat berkontribusi dalam penerjemahan. <a>Selengkapnya</a>",
@@ -1046,7 +1051,8 @@
             "results_header": "Hasil",
             "ranked_with_vote_count": "Peringkat {{ordinal_rank}} dengan {{count}} suara",
             "submitted_by_contributors": "Dikirimkan oleh {{contributors}}",
-            "time_remaining_before_deadline": "{{time_duration}} sebelum tenggat waktu"
+            "time_remaining_before_deadline": "{{time_duration}} sebelum tenggat waktu",
+            "rated_by_people_count_plural": "Dinilai oleh {{count}} orang sejauh ini"
         },
         "header": {
             "hosted_by": "Diselenggarakan oleh {{hosts}}",
@@ -1096,7 +1102,7 @@
         "project_list": {
             "analytics": "Analisis",
             "widget": "Widget",
-            "edit": "Edit",
+            "edit": "Ubah",
             "no_image": "Tidak Ada Gambar"
         },
         "analytics_summary_header": "Rangkuman",
@@ -1227,7 +1233,7 @@
         "recently_updated_pages_header": "Halaman yang baru diperbarui",
         "project_header": {
             "edit_project": "Edit proyek",
-            "devlog": "Devlog",
+            "devlog": "Log developer",
             "metadata": "Metadata",
             "analytics": "Analisis",
             "distribute": "Distribusi",
@@ -1318,7 +1324,7 @@
         "things_you_own_header": "Yang kamu miliki",
         "view_all_link": "Lihat semua",
         "things_rated_header": "Yang sudah kamu rating",
-        "permalink": "Permalink",
+        "permalink": "Tautan permanen",
         "private_toggle": "Pribadi",
         "go_to_collection_link": "Ke koleksi",
         "empty_collection_message": "Koleksi ini kosong",
@@ -1340,7 +1346,7 @@
             "follow_creator": "Cobalah mengikuti pembuat {{project_title}} agar selalu mendapat info terbaru mengenai rilis terbaru mereka.",
             "choose_stars": "Pilih rating dari 1 hingga 5 bintang."
         },
-        "redeem_button": "Redeem",
+        "redeem_button": "Tebus",
         "show_on_my_profile_toggle": "Tampilkan di profil saya",
         "gift_button": "Hadiah"
     },
