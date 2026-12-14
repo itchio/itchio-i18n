@@ -258,10 +258,10 @@
         },
         "looking_for_something_you_bought": "Ψάχνετε κάτι που αγοράσατε;",
         "create_a_new_account": "Δημιουργία νέου λογαριασμού",
-        "welcome_back": "Καλώς ήλθες!",
-        "welcome_to_itchio": "Καλώς ήλθες στο itch.io!",
+        "welcome_back": "Καλώς ήρθατε πίσω!",
+        "welcome_to_itchio": "Καλώς ήρθατε στο itch.io!",
         "errors": {
-            "accept_terms": "Πρέπει να αποδεχθείς τους Όρους Χρήσεις",
+            "accept_terms": "ρέπει να αποδεχτείτε τους Όρους Χρήσης",
             "please_enter_a_valid_email_address": "Παρακαλώ εισάγετε μια έγκυρη διεύθυνση ηλεκτρονικού ταχυδρομείου"
         },
         "intent": {
