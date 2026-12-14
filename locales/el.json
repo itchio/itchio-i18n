@@ -142,17 +142,17 @@
             "save": "Αποθήκευση",
             "email_address": "Διεύθυνση Ταχυδρομείου",
             "optional": "Προαιρετικό",
-            "search": "Αναζήτησε",
+            "search": "αναζήτηση",
             "submit": "Υποβολή",
             "form_errors": "Παρακαλώ ελέγξτε τις πληροφορίες που δώσατε",
             "confirm": "Επιβεβαίωση"
         },
         "page_number": "Σελίδα {{page_number}}",
         "follow_button": {
-            "follow_username": "Ακολούθησε {{username}}",
-            "follow": "Ακολούθησε",
-            "following_username": "Ακολούθησε {{username}}",
-            "following": "Σε ακολούθηση",
+            "follow_username": "Ακολουθήστε τον/την {{username}}",
+            "follow": "Ακολουθήστε",
+            "following_username": "Ακολουθείτε {{username}}",
+            "following": "Ακολουθείτε",
             "unfollow_username": "Άρση ακολούθησης{{username}}",
             "unfollow": "Άρση ακολούθησης"
         },
@@ -175,10 +175,10 @@
             "first_page": "Επόμενη σελίδα"
         },
         "collection_button": {
-            "add_to_collection": "Πρόσθεσε στη συλλογή"
+            "add_to_collection": "Προσθήκη στη συλλογή"
         },
         "lightboxes": {
-            "close": "Κλείσε",
+            "close": "Κλείσιμο",
             "error_title": "Το αίτημά σας δεν μπορούσε να ολοκληρωθεί"
         },
         "countdown": {
@@ -189,8 +189,8 @@
             "minutes": "λεπτά",
             "seconds": "δεύτερα"
         },
-        "view_more": "Δες περισσότερα",
-        "dismiss": "Απόρριψε",
+        "view_more": "Προβολή περισσότερων",
+        "dismiss": "Απόρριψη",
         "release_statuses": {
             "in_development": "Σε ανάπτυξη",
             "prototype": "Πρωτότυπο",
@@ -233,10 +233,10 @@
             "draft": "Προσχέδιο"
         },
         "errors": {
-            "server_error": "Εξυπηρετητής απέτυχε να αντιδράσει, παρακαλούμε δοκιμάστε ξανά αργότερα"
+            "server_error": "Ο διακομιστής απέτυχε να ανταποκριθεί, παρακαλούμε δοκιμάστε ξανά αργότερα"
         },
         "platforms": {
-            "web": "Δίκτυο"
+            "web": "Ιστός"
         }
     },
     "blog": {
