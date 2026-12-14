@@ -222,7 +222,7 @@
             "highcontrast": "Υψηλή αντίθεση"
         },
         "multiplayer_features": {
-            "local": "Πολλοί παίκτες τοπικά",
+            "local": "Τοπικό πολυπαίκτη",
             "server": "Δικτυακός multiplayer που βασίζεται σε διακομιστή",
             "adhoc": "Ad-hoc δικτυακό multiplayer"
         },
