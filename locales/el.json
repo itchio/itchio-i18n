@@ -414,7 +414,7 @@
             "average_session_duration": "Μέση περίοδος συνεδρίας"
         },
         "community_header": "Κοινωνία",
-        "community_view_all_posts": "Δες όλες τις αναρτήσεις",
+        "community_view_all_posts": "Προβολή όλων των αναρτήσεων",
         "community_post_author": "από {{username}}",
         "community_posts_count": "{{count}} ανάρτηση",
         "community_posts_count_plural": "{{count}} αναρτήσεις",
