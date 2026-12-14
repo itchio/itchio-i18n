@@ -282,18 +282,18 @@
         "you_are_logged_out": "Είστε αποσυνδεδεμένοι"
     },
     "user_register": {
-        "create_an_account_on_itchio": "Δημιούργησε ένα λογαριασμό στο itch.io",
+        "create_an_account_on_itchio": "Δημιουργία λογαριασμού στο itch.io",
         "register_form": {
             "create_account": "Δημιουργία λογαριασμού",
-            "already_have_account": "ή έχεις ήδη ένα λογαριασμό;",
+            "already_have_account": "ή έχετε ήδη έναν λογαριασμό;",
             "log_in": "Είσοδος",
             "accept_tos": "Αποδέχομαι τους <1>Όρους Χρήσεις</1>",
             "interest_gamer": "Ενδιαφέρομαι να παίξω ή να κατεβάσω παιχνίδια στο itch.io",
             "interest_developer": "Ενδιαφέρομαι να διαμοιράσω περιεχόμενο στο itch.io",
-            "about_you": "Σχετικά με εσένα",
-            "your_email_address": "Η ταχυδρομική σου διεύθυνση",
+            "about_you": "Σχετικά με εσάς",
+            "your_email_address": "Η ταχυδρομική σας διεύθυνση",
             "password": "Κωδικός πρόσβασης",
-            "repeat_password": "Επανέλαβε κωδικό πρόσβασης",
+            "repeat_password": "Επανάληψη κωδικού πρόσβασης",
             "username": "Όνομα χρήστη",
             "url_preview": "Η σελίδα προφίλ σας θα είναι",
             "other_registration_methods": "Άλλοι τρόποι εγγραφής",
