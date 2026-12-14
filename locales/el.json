@@ -1021,8 +1021,8 @@
             "submissions_summary_plural": "<s> {{count}} καταχωρίσεις</s> υποβλήθηκαν μεταξύ {{start_date}} και {{end_date}}.",
             "votes_cast_count": "<s> {{count}} </s> Ψήφισε μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
             "votes_cast_count_plural": "<s> {{count}} </s> Ψήφισε μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
-            "ratings_given_submissions_count": "<s> {{count}} βαθμολογία </s> δόθηκε σε <s> {{submission_count}} καταχωρίσεις </s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
-            "ratings_given_submissions_count_plural": "<s> {{count}} βαθμολογία </s> δόθηκε σε <s> {{submission_count}} καταχωρίσεις </s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}."
+            "ratings_given_submissions_count": "<s> {{count}} αξιολόγηση</s> δόθηκε σε <s> {{submission_count}} καταχωρίσεις</s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
+            "ratings_given_submissions_count_plural": "<s> {{count}} αξιολογήσεις</s> δόθηκαν σε <s> {{submission_count}} καταχωρίσεις</s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}."
         },
         "submission": {
             "results_table_criteria": "Κριτήρια",
