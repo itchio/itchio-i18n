@@ -764,7 +764,7 @@
             "press_access": "Πρόσβαση τύπου",
             "privacy": "Απόρρητο",
             "api_keys": "Κλειδιά API",
-            "developer_header": "Προγραμματιστής",
+            "developer_header": "Αναπτυκτής",
             "support_email": "Ηλεκτρονική διεύθυνση υποστήριξης",
             "billing_address": "Διεύθυνση χρέωσης",
             "data_export": "Εξαγωγή Δεδομένων",
@@ -1256,11 +1256,11 @@
         "page_title": "Ταμπλό Δημιουργού",
         "create_new_project_button": "Δημιουργία νέου πρότζεκτ",
         "analytics_summary_header": "Σύνοψη",
-        "intro_text": "Είσαι δημιουργός; Ανέβασε το πρώτο σου παιχνίδι",
+        "intro_text": "Είσαι αναπτυκτής; Ανέβασε το πρώτο σου παιχνίδι",
         "dashboard": "Ταμπλό",
         "not_a_developer_escape": "Όχι, με πήρε στη ροή παιχνιδιών",
         "recently_updated_pages_header": "Πρόσφατα ενημερωμένες σελίδες",
-        "new_devlog": "Νέο devlog",
+        "new_devlog": "Νέο ημερολόγιο ανάπτυξης",
         "blog_posts": {
             "new_post": "Νέα δημοσίευση"
         }
@@ -1324,7 +1324,7 @@
         },
         "latest_featured_games_header": "Τελευταία επιλεγμένα παιχνίδια",
         "filter_new_projects_tab": "Νέα έργα",
-        "filter_devlogs_tab": "Αρχεία καταγραφής προγραμματιστών",
+        "filter_devlogs_tab": "Ημερολόγια αναπτυκτών",
         "to_follow": {
             "people_to_follow_header": "Οι άνθρωποι να ακολουθήσουν",
             "to_follow_description": "Ακολουθούν ορισμένοι λογαριασμοί που μπορεί να σας ενδιαφέρουν να ακολουθήσετε."
