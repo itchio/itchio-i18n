@@ -375,7 +375,7 @@
         "percent_off": "<s>{{percent}}%</s> Έκπτωση",
         "price_or_more": "{{price}} <s>ή παραπάνω</s>",
         "in_order_to_access": "Για να αποκτήσετε πρόσβαση σε αυτό το {{noun}}, πρέπει να το αγοράσετε στην ελάχιστη τιμή των {{price}} ή περισσότερο.",
-        "devlog_view_all_posts": "Δες όλες τις αναρτήσεις",
+        "devlog_view_all_posts": "Προβολή όλων των αναρτήσεων",
         "your_purchase_comes_with_a_steam_key": "Η αγορά σου μπορεί να έρθει με ένα κλειδί STEAM.",
         "donate_button": "Υποστήριξε Αυτό {{noun}}",
         "comments": {
