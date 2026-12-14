@@ -252,7 +252,7 @@
             "password": "Κωδικός πρόσβασης",
             "forgot_password": "Ξέχασα κωδικό πρόσβασης",
             "create_account": "Δημιουργία λογαριασμού",
-            "or_log_in_with_another_site": "Ή κάνε είσοδο με άλλη ιστοσελίδα",
+            "or_log_in_with_another_site": "Ή συνδεθείτε μέσω άλλης ιστοσελίδας",
             "or": "ή",
             "log_in_button": "Είσοδος"
         },
