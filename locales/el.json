@@ -126,7 +126,7 @@
             "gamepad": "Χειριστήριο (οποιοδήποτε)",
             "joystick": "Μοχλός (Joystick)",
             "phone": "Κινητό τηλέφωνο",
-            "dance_pad": "Μαξιλάρι χορού",
+            "dance_pad": "Τάπητας χορού",
             "midi_controller": "Ελεγκτής MIDI"
         },
         "durations": {
@@ -223,8 +223,8 @@
         },
         "multiplayer_features": {
             "local": "Τοπικό πολυπαίκτη",
-            "server": "Δικτυακός multiplayer που βασίζεται σε διακομιστή",
-            "adhoc": "Ad-hoc δικτυακό multiplayer"
+            "server": "Δικτυακός πολυπαίκτης που βασίζεται σε διακομιστή",
+            "adhoc": "δικτυακό πολυπαίκτη τοπικού δικτύου"
         },
         "project_visibility": {
             "restricted": "Περιορισμένο",
