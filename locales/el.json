@@ -127,7 +127,7 @@
             "joystick": "Μοχλός (Joystick)",
             "phone": "Κινητό τηλέφωνο",
             "dance_pad": "Τάπητας χορού",
-            "midi_controller": "Ελεγκτής MIDI"
+            "midi_controller": "Χειριστήριο MIDI"
         },
         "durations": {
             "seconds": "Λίγα δεύτερα",
