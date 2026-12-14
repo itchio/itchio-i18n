@@ -376,7 +376,7 @@
         "price_or_more": "{{price}} <s>ή παραπάνω</s>",
         "in_order_to_access": "Για να αποκτήσετε πρόσβαση σε αυτό το {{noun}}, πρέπει να το αγοράσετε στην ελάχιστη τιμή των {{price}} ή περισσότερο.",
         "devlog_view_all_posts": "Προβολή όλων των αναρτήσεων",
-        "your_purchase_comes_with_a_steam_key": "Η αγορά σου μπορεί να έρθει με ένα κλειδί STEAM.",
+        "your_purchase_comes_with_a_steam_key": "Η αγορά σας περιλαμβάνει ένα κλειδί Steam.",
         "donate_button": "Υποστήριξε Αυτό {{noun}}",
         "comments": {
             "comments_header": "Σχόλια",
@@ -496,7 +496,7 @@
         "download_access": "Κλικ στο «Λήψη τώρα» για να αποκτήσετε πρόσβαση στα ακόλουθα αρχεία:",
         "get_access": "Θα αποκτήσετε πρόσβαση στα ακόλουθα αρχεία:",
         "get_access_preorder": "Θα αποκτήσετε πρόσβαση στα ακόλουθα αρχεία μόλις κυκλοφορήσουν:",
-        "steam_key_bundle_disclaimer": "(Σημείωση: κλειδί Steam δεν περιέχεται στο {{bundle_title}})",
+        "steam_key_bundle_disclaimer": "(Σημείωση: Το κλειδί Steam δεν περιέχεται στο {{bundle_title}})",
         "join_the_community": "Συμμετέχετε στη κοινότητα",
         "report_form": {
             "title": "Σελίδα αναφοράς '{{page_title}}'",
