@@ -364,7 +364,7 @@
         "install_instructions": "Οδηγίες εγκατάστασεις",
         "download_header": "Λήψη",
         "unavailable": "Το {{game_noun}} δεν είναι διαθέσιμο αυτήν τη στιγμή",
-        "purchase_header": "Αγόρασε",
+        "purchase_header": "Αγορά",
         "will_be_available_in": "Θα είναι διαθέσιμο {{time_remaining}}.",
         "download_or_claim_button": "Κατέβασε ή διεκδίκησε",
         "download_now_button": "Κατέβασε Τώρα",
@@ -493,7 +493,7 @@
             "app_learn_more": "<s>Νέο!</s> Δοκιμάστε την εφαρμογή desktop του itch.io για λήψη και διαχείριση της βιβλιοθήκης σας. <a>Μάθετε περισσότερα</a>"
         },
         "empty_page": "Δεν φαίνεται να υπάρχει τίποτα εδώ…",
-        "download_access": "Πάτα κατέβασε τώρα για να πάρεις πρόσβαση στα ακόλουθα αρχεία:",
+        "download_access": "Κλικ στο «Λήψη τώρα» για να αποκτήσετε πρόσβαση στα ακόλουθα αρχεία:",
         "get_access": "Θα πάρεις πρόσβαση στα ακόλουθα αρχεία:",
         "get_access_preorder": "Θα πάρετε πρόσβαση στα ακόλουθα αρχεία αφότου έχουν κυκλοφορήσει:",
         "steam_key_bundle_disclaimer": "(Σημείωση: κλειδί Steam δεν περιέχεται στο {{bundle_title}})",
