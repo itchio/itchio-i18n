@@ -422,9 +422,9 @@
         "available_header": "Διαθέσιμο σε",
         "also_available_header": "Επίσης διαθέσιμο σε",
         "empty_page_no_uploads": "Ο δημιουργός δεν έχει ανεβάσει τίποτα ακόμα…",
-        "post_a_new_topic": "Ανάρτησε νέο θέμα",
+        "post_a_new_topic": "Ανάρτηση νέου θέματος",
         "upload_list": {
-            "preorder": "Προ-παρήγγειλε",
+            "preorder": "Προπαραγγελία",
             "download": "Κατέβασε",
             "play_in_browser": "Παίξε στον φυλλομετρητή",
             "if_you_pay_price_or_more": "εάν πληρώσεις {{price}} ή παραπάνω",
