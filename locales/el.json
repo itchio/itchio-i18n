@@ -1361,9 +1361,9 @@
             "rating_deleted_summary": "Η βαθμολογία σας διαγράφηκε.",
             "delete_button": "Διαγραφή βαθμολόγησης και αξιολόγησης",
             "choose_stars": "Επιλέξτε μια βαθμολογία από 1 έως 5 αστέρια.",
-            "you_rated_this_project_ago": "Αξιολογήσατε αυτό το έργο {{time_ago}}.",
+            "you_rated_this_project_ago": "Βαθμολογήσατε αυτό το έργο {{time_ago}}.",
             "follow_creator": "Εξετάστε το ενδεχόμενο να ακολουθήσετε τον δημιουργό του {{project_title}} για να ενημερώνεστε για τις τελευταίες κυκλοφορίες του.",
-            "rate_header": "Αξιολόγηση και κριτική {{project_title}}"
+            "rate_header": "Βαθμολογήστε & Αξιολογήστε {{project_title}}"
         },
         "redeem_button": "Εξαργυρώνω",
         "permalink": "Μόνιμος σύνδεσμος"
