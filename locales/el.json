@@ -426,8 +426,8 @@
         "upload_list": {
             "preorder": "Προπαραγγελία",
             "download": "Λήψη",
-            "play_in_browser": "Παίξε στον φυλλομετρητή",
-            "if_you_pay_price_or_more": "εάν πληρώσεις {{price}} ή παραπάνω",
+            "play_in_browser": "Παίξε στον περιηγητή",
+            "if_you_pay_price_or_more": "αν πληρώσετε {{price}} ή περισσότερο",
             "version_name": "Έκδοση {{version_name}}",
             "this_file_will_be_available_when_the_creator_uploads_it": "Αυτό το αρχείο θα είναι διαθέσιμο όταν ο δημιουργός το ανεβάσει",
             "empty_message": "Τίποτα δεν είναι διαθέσιμο για λήψη ακόμα."
