@@ -96,7 +96,7 @@
         "top_sellers": "Κορυφαίες πωλήσεις",
         "view_all": "Προβολή όλων",
         "recommended_for_you": "Προτεινόμενα για εσένα",
-        "recommendations_based_on": "Βασισμένα στα πράγματα που αγοράσατε, κατεβάσατε και αξιολογήσατε",
+        "recommendations_based_on": "Βασισμένα στα πράγματα που αγοράσατε, κατεβάσατε και βαθμολογήσατε",
         "view_more": "Προβολή περισσότερων",
         "people_to_follow": "Άτομα για ακολούθηση",
         "view_all_games_on_sale": "Προβολή όλων των παιχνιδιών σε έκπτωση",
@@ -266,7 +266,7 @@
         },
         "intent": {
             "comment": "Θα χρειαστείτε λογαριασμό στο itch.io για να αφήσετε σχόλιο.",
-            "rate_game": "Θα χρειαστείτε έναν λογαριασμό στο itch.io προτού να αξιολογήσετε ένα παιχνίδι.",
+            "rate_game": "Θα χρειαστείτε έναν λογαριασμό στο itch.io προτού να βαθμολογήσετε ένα παιχνίδι.",
             "follow": "Θα χρειαστείτε έναν λογαριασμό στο itch.io προτού μπορέσετε να ακολουθήσετε κάποιον.",
             "follow_username": "Θα χρειαστείτε έναν λογαριασμό στο itch.io προτού μπορέσετε να ακολουθήσετε τον χρήστη <1>{{username}}</1>.",
             "collection": "Θα χρειαστείτε έναν λογαριασμό στο itch.io προτού μπορέσετε να προσθέσετε περιεχόμενο σε μια συλλογή.",
@@ -426,20 +426,20 @@
         "upload_list": {
             "preorder": "Προπαραγγελία",
             "download": "Λήψη",
-            "play_in_browser": "Παίξε στον περιηγητή",
+            "play_in_browser": "Παίξτε στον περιηγητή",
             "if_you_pay_price_or_more": "αν πληρώσετε {{price}} ή περισσότερο",
             "version_name": "Έκδοση {{version_name}}",
             "this_file_will_be_available_when_the_creator_uploads_it": "Αυτό το αρχείο θα είναι διαθέσιμο όταν ο δημιουργός το ανεβάσει",
             "empty_message": "Τίποτα δεν είναι διαθέσιμο για λήψη ακόμα."
         },
         "layout": {
-            "view_all_by_name": "Δες όλα από {{name}}",
+            "view_all_by_name": "Δείτε όλα από {{name}}",
             "creator": "Δημιουργός",
-            "follow": "Ακολούθησε",
-            "following": "Σε ακολούθηση",
-            "follow_username": "Ακολούθησε{{username}}",
-            "following_username": "Σε ακολούθηση {{username}}",
-            "add_to_collection": "Πρόσθεση Σε Συλλογή",
+            "follow": "Ακολουθήστε",
+            "following": "Ακολουθείτε",
+            "follow_username": "Ακολουθήστε{{username}}",
+            "following_username": "Ακολουθείτε {{username}}",
+            "add_to_collection": "Προσθέστε στη συλλογή",
             "add_to_collection_short": "Συλλογή",
             "comments": "Σχόλια",
             "community": "Κοινότητα",
@@ -470,7 +470,7 @@
                 "this_is_a_submission_to_jam_title": "Αυτή είναι μια υποβολή στο {{jam_title}}",
                 "view_the_submission_page": "Δείτε τη σελίδα υποβολής",
                 "now_accepting_ratings": "Η μαρμελάδα δέχεται επί του παρόντος βαθμολογίες για εγγραφές.",
-                "accepting_ratiings": "Η εκδήλωση αυτή τη στιγμή δέχεται αξιολογήσεις για υποβολές. <a>Μάθετε περισσότερα</a>",
+                "accepting_ratiings": "Η εκδήλωση αυτή τη στιγμή δέχεται βαθμολογίες για υποβολές. <a>Μάθετε περισσότερα</a>",
                 "rating_instructions": "Βαθμολογήστε και σχολιάστε αυτήν την καταχώρηση για τη μαρμελάδα, μεταβαίνοντας στη σελίδα υποβολής από τον παραπάνω σύνδεσμο."
             },
             "edit_your_rating": "Επεξεργαστείτε Τη Βαθμολογία Σας",
@@ -1013,16 +1013,16 @@
             "empty_page_message": "Κανένα αποτέλεσμα σε αυτή τη σελίδα",
             "sort_by_criteria": "Από κριτήρια",
             "sort_overall": "Συνολικά",
-            "ratings_given_count": "<s> {{count}} αξιολόγηση</s> δόθηκε μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
-            "ratings_given_count_plural": "<s> {{count}}αξιολογήσεις</s> δόθηκαν μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
-            "average_and_median_results": "Ο μέσος αριθμός αξιολογήσεων ανά παιχνίδι ήταν <s> {{average_ratings}} </s> και ο διάμεσος ήταν <s> {{median_ratings}} </s>.",
+            "ratings_given_count": "<s> {{count}} βαθμολογία</s> δόθηκε μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
+            "ratings_given_count_plural": "<s> {{count}}βαθμολογίες</s> δόθηκαν μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
+            "average_and_median_results": "Ο μέσος αριθμός βαθμολογιών ανά παιχνίδι ήταν <s>{{average_ratings}}</s> και ο διάμεσος ήταν <s>{{median_ratings}}</s>.",
             "no_rankings_available": "Δεν υπάρχουν διαθέσιμες βαθμολογίες",
             "submissions_summary": "<s> {{count}} καταχώριση</s> υποβλήθηκε μεταξύ {{start_date}} και {{end_date}}.",
             "submissions_summary_plural": "<s> {{count}} καταχωρίσεις</s> υποβλήθηκαν μεταξύ {{start_date}} και {{end_date}}.",
             "votes_cast_count": "<s> {{count}} </s> Ψήφισε μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
             "votes_cast_count_plural": "<s> {{count}} </s> Ψήφισε μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
-            "ratings_given_submissions_count": "<s> {{count}} αξιολόγηση</s> δόθηκε σε <s> {{submission_count}} καταχωρίσεις</s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
-            "ratings_given_submissions_count_plural": "<s> {{count}} αξιολογήσεις</s> δόθηκαν σε <s> {{submission_count}} καταχωρίσεις</s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}."
+            "ratings_given_submissions_count": "<s> {{count}} βαθμολογία</s> δόθηκε σε <s> {{submission_count}} καταχωρίσεις</s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}.",
+            "ratings_given_submissions_count_plural": "<s> {{count}} βαθμολογίες</s> δόθηκαν σε <s> {{submission_count}} καταχωρίσεις</s> ({{percent}}%) μεταξύ {{vote_start_date}} και {{vote_end_date}}."
         },
         "submission": {
             "results_table_criteria": "Κριτήρια",
@@ -1050,13 +1050,13 @@
                 "save_vote": "Αποθήκευση ψήφου",
                 "you_havent_rated_this_submission_yet": "Δεν έχετε βαθμολογήσει αυτή την υποβολή ακόμα.",
                 "not_open_yet": "Η περίοδος υποβολής αυτής της μαρμελάδας δεν έχει τελειώσει ακόμα. Η βαθμολογία ανοίγει {{start_date}}.",
-                "unavailable_to_rate": "Δεν μπορείτε να αξιολογήσετε αυτό το έργο επειδή δεν έχετε υποβάλει τη δική σας καταχώριση. Ωστόσο, μπορείτε να αφήσετε ένα σχόλιο παρακάτω.",
+                "unavailable_to_rate": "Δεν μπορείτε να βαθμολογήσετε αυτό το έργο επειδή δεν έχετε υποβάλει τη δική σας καταχώριση. Ωστόσο, μπορείτε να αφήσετε ένα σχόλιο παρακάτω.",
                 "sign_up_to_vote": "<a>Εγγραφείτε με έναν λογαριασμό itch.io</a> για να ψηφίσετε και να αφήσετε σχόλια.",
-                "you_will_be_able_to_rate_if_you_submit": "Θα μπορείτε να αξιολογήσετε αυτήν την καταχώριση εάν υποβάλετε σε αυτήν την εμπλοκή.",
-                "other_participants_can_rate": "Άλλοι που έχουν εισέλθει στο μαρμελάδα θα μπορούν να αξιολογήσουν την καταχώρισή σας.",
-                "disqualified_message": "Αυτή η καταχώριση αποκλείεται και δεν είναι κατάλληλη για αξιολογήσεις.",
-                "sign_up_to_rate": "<a>Εγγραφείτε με έναν λογαριασμό itch.io</a> για να αξιολογήσετε και να αφήσετε σχόλια.",
-                "participate_to_rate_message": "Για να αξιολογήσετε αυτήν την υποβολή, πρέπει να <a>συνδεθείτε στο itch.io</a> και να έχετε υποβάλει τη δική σας καταχώριση. Όποιος έχει λογαριασμό μπορεί να αφήσει ένα σχόλιο."
+                "you_will_be_able_to_rate_if_you_submit": "Θα μπορείτε να βαθμολογήσετε αυτήν την καταχώριση εάν υποβάλετε σε αυτήν την εκδήλωση.",
+                "other_participants_can_rate": "Άλλοι που έχουν εισέλθει στην εκδήλωση θα μπορούν να βαθμολογήσουν την καταχώρισή σας.",
+                "disqualified_message": "Αυτή η καταχώριση αποκλείεται και δεν είναι κατάλληλη για βαθμολογίες.",
+                "sign_up_to_rate": "<a>Εγγραφείτε με έναν λογαριασμό itch.io</a> για να βαθμολογήσετε και να αφήσετε σχόλια.",
+                "participate_to_rate_message": "Για να βαθμολογήσετε αυτήν την υποβολή, πρέπει να <a>συνδεθείτε στο itch.io</a> και να έχετε υποβάλει τη δική σας καταχώριση. Όποιος έχει λογαριασμό μπορεί να αφήσει ένα σχόλιο."
             },
             "remove_this_submission_button": "Αφαίρεση αυτής της υποβολής",
             "view_game_page": "Προβολή σελίδας παιχνιδιού",
@@ -1070,8 +1070,8 @@
             "a_jam_submission": "Υποβολή μαρμελάδας",
             "link_to_itchio_page": "Η σελίδα itch.io του {{game_title}}",
             "score_information": "Το σκορ προσαρμόζεται από το ακατέργαστο σκορ από τον μέσο αριθμό βαθμολογιών ανά παιχνίδι στο μαρμελάδα.",
-            "ranked_from_count_plural": "Κατατάχθηκε από <s> {{count}}αξιολογήσεις</s>.",
-            "ranked_from_count": "Κατατάχθηκε από <s> {{count}}αξιολόγησης</s>.",
+            "ranked_from_count_plural": "Κατατάχθηκε από <s> {{count}}βαθμολογίες</s>.",
+            "ranked_from_count": "Κατατάχθηκε από <s> {{count}}βαθμολογία</s>.",
             "ranked_with_vote_count": "Κατατάχθηκε {{ordinal_rank}} με {{count}} ψήφο",
             "ranked_with_vote_count_plural": "Κατατάχθηκε {{ordinal_rank}} με {{count}} ψήφο"
         },
@@ -1086,7 +1086,7 @@
             "empty_results": "Καμία υποβολή δεν ταιριάζει με το φίλτρο σου",
             "rated": "Βαθμολογήθηκε",
             "there_are_no_submissions_yet": "Δεν υπάρχουν ακόμη υποβολές",
-            "help_submissions_in_need_of_ratings": "Βοηθήστε να αξιολογήσετε υποβολές που έχουν λίγες αξιολογήσεις: <a>Υποβολές που χρειάζονται αξιολογήσεις</a>"
+            "help_submissions_in_need_of_ratings": "Βοηθήστε να βαθμολογήσετε υποβολές που έχουν λίγες βαθμολογίες: <a>Υποβολές που χρειάζονται βαθμολογίες</a>"
         },
         "screenshots": {
             "loading_more": "Φόρτωση περισσότερων στιγμιότυπων οθόνης …",
@@ -1320,7 +1320,7 @@
         },
         "to_rate": {
             "projects_to_rate_header": "Πρότζεκτ για βαθμολόγηση",
-            "to_rate_description": "Ακολουθούν ορισμένα πράγματα με τα οποία αλληλεπιδράσατε αλλά δεν έχετε αξιολογήσει."
+            "to_rate_description": "Ακολουθούν ορισμένα πράγματα με τα οποία αλληλεπιδράσατε αλλά δεν έχετε βαθμολογήσει."
         },
         "latest_featured_games_header": "Τελευταία επιλεγμένα παιχνίδια",
         "filter_new_projects_tab": "Νέα έργα",
@@ -1347,14 +1347,14 @@
             "my_purchases": "Οι αγορές μου",
             "recommended_for_you": "Συνιστάται για εσένα",
             "things_on_sale": "Πράγματα σε Έκπτωση",
-            "things_to_rate": "Αξιολογήσεις"
+            "things_to_rate": "Πράγματα προς βαθμολόγηση"
         },
         "download_button": "Λήψη",
         "gift_button": "Δώρο",
         "empty_collection_message": "Αυτή η συλλογή είναι άδεια",
         "private_toggle": "Ιδιωτικός",
         "show_on_my_profile_toggle": "Εμφάνιση στο προφίλ μου",
-        "things_rated_header": "Πράγματα που έχετε αξιολογήσει",
+        "things_rated_header": "Πράγματα που έχετε βαθμολογήσει",
         "rate_game": {
             "rating_saved_header": "Η βαθμολογία αποθηκεύτηκε",
             "rating_removed_header": "Η βαθμολογία καταργήθηκε",
