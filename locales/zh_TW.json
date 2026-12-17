@@ -319,7 +319,7 @@
     "app": {
         "summary": "itch.io應用程式，<s>itch</s>，讓你毫不費力地從 itch.io 下載並運行遊戲和軟件。你所有下載的內容都會被保存在一個位置，並且會自動更新。你可以通過應用內瀏覽器訪問收藏和購買的內容，或者瀏覽新遊戲。",
         "browse_description": "在 itch.io 上，創作者可自訂作品頁面外觀。透過內建瀏覽器探索 <a>創作者獨特的頁面設計</a>，並下載和安裝遊戲。",
-        "updates_description": "不只您安裝的遊戲會自動更新，客戶端也會在有新功能推出時自動更新。使用我們新的命令列工具的遊戲會應用<em>差異更新檔</em>，確保您只需要下載遊戲有更動的部分。",
+        "updates_description": "不只您安裝的遊戲會自動更新，客戶端也會在有新功能推出時自動更新。使用我們新的命令列工具的遊戲會應用 <em>差異更新檔</em>，確保您只需要下載遊戲有更動的部分。",
         "community_description": "<1>加入社群</1>以了解更多客戶端開發事項。與 itch.io 其他成員分享功能需求或是反饋。如果您是程式設計師，相信你會很高興聽到整個專案有<2>在 GitHub 上開源</2>，我們期待您的 pull requests。",
         "read_the_app_guide": "閱讀應用程式指南",
         "open_source": "開源",
@@ -329,7 +329,7 @@
         "for_platforms": "對應 <1>Windows</1>、<2>macOS</2>、和<3>Linux</3>",
         "more_info_links": "<1>閱讀常見問題</1>或<2>閱讀應用程式指南</2>",
         "learn_more_below": "瞭解更多",
-        "contribute_link": "想要貢獻？<a>在 GitHub 上查看原始碼</a>",
+        "contribute_link": "想要出一份力？<a>在 GitHub 上查看原始碼</a>",
         "updates": "更新",
         "browse_header": "以創作者所想要的方式瀏覽遊戲",
         "updates_header": "保持更新",
@@ -429,7 +429,7 @@
         },
         "after_download": {
             "more_from_itchio_header": "查看 itch.io 上的更多訊息",
-            "app_learn_more": "<s>新消息！</s>使用itch.io桌面應用程式來下載和管理您的遊戲庫。<a>瞭解更多</a>",
+            "app_learn_more": "<s>新消息！</s> 使用itch.io桌面應用程式來下載和管理您的遊戲庫。 <a>瞭解更多</a>",
             "share_this_project": "分享本项目",
             "thanks_for_downloading_title": "感謝您的下載",
             "thanks_project_author": "感謝您下載 {{author}} 的 {{project}}。",
@@ -446,7 +446,7 @@
             "comments_header": "留言",
             "leave_a_comment_header": "留下評論",
             "leave_a_comment": "留下評論",
-            "log_in_to_leave_comment": "<a>登入itch.io</a>來留下評論。",
+            "log_in_to_leave_comment": "<a>登入 itch.io</a> 來留下評論。",
             "click_to_leave_a_comment": "點擊以留下評論…",
             "post_comment": "送出評論",
             "write_your_comment": "寫下您的評論……"
@@ -504,8 +504,8 @@
             "topic_is_archived": "此主題已封存。已經不列在主題列表中且無法再張貼新內容。",
             "this_reply_will_go_to_the_topic_author": "將回覆給主題的作者，{{username}}。",
             "a_topic_by_username_created_time_ago": "{{time_ago}}前由 {{username}} 發表的主題",
-            "create_related_topic": "如果您要發表相關內容，可以考慮<a>在{{category_name}}中創建一個主題</a>。",
-            "reply_to_someone_else": "想要回覆其他人？點擊他們文章下方的<s>回覆</s>。",
+            "create_related_topic": "如果您要發表相關內容，可以考慮 <a>在 {{category_name}} 中創建一個主題</a>。",
+            "reply_to_someone_else": "想要回覆其他人？點擊他們文章下方的 <s>回覆</s> 。",
             "replies_count": "回覆：{{count}}則",
             "reply": "回覆",
             "log_in_to_reply": "登入以回覆",
@@ -555,7 +555,7 @@
         },
         "new_topic": {
             "moderator_tools": "管理員工具",
-            "see_community_guidelines": "有關 itch.io 社群政策，請參見<a>社群方針</a>。",
+            "see_community_guidelines": "有關 itch.io 社群政策，請參見 <a>社群方針</a> 。",
             "sticky": "置頂",
             "locked": "鎖定",
             "moderation_options": "選項",
@@ -629,7 +629,7 @@
         "preorder_title": "預購'{{title}}'",
         "sold_out_notice": "本商品目前已售完，晚點再來。",
         "support_message": "贊助本项目的開發者",
-        "percent_off_until": "在 {{end_date}} 之前的全部購買可省下<s> {{rate}}%</s>。",
+        "percent_off_until": "在 {{end_date}} 之前的全部購買可省下<s>{{rate}}%</s>。",
         "buy_as_bundle_plural": "你可以用{{price}}購買包含本產品的組合包（共有{{count}}件商品）：",
         "free_pay_what_you_want": "這個作品是免費的，但創作者接受您支付一個您認為合適的金額作為支持。",
         "no_thanks_just_take_me_to_the_downloads": "不了，謝謝，直接進入下載頁面",
@@ -645,7 +645,7 @@
         "go_back": "返回",
         "continue_payment": "繼續付款",
         "billing_address": "帳單地址",
-        "contact_support_on_error": "如果問題持續存在，請聯繫<a> itch.io支持</a>並提供所有相關細節。"
+        "contact_support_on_error": "如果問題持續存在，請聯繫 <a>itch.io支持</a> 並提供所有相關細節。"
     },
     "collection": {
         "empty_collection_message": "這個收藏沒有東西。",
@@ -661,10 +661,11 @@
         "blurb_author_says": "{{author}} 說",
         "remove_confirm": "確定是否從此收藏移除此項目",
         "edit_blurb": "編輯簡介",
-        "edit_contributors": "編輯協作者"
+        "edit_contributors": "編輯協作者",
+        "edit_order": "編輯順序"
     },
     "browse": {
-        "upload_your_project": "<a>上傳你的项目</a>到 itch.io 以在此展示。",
+        "upload_your_project": "<a>上傳你的项目</a> 到 itch.io 以在此展示。",
         "filter_group_session_length": "平均遊玩時間",
         "sort_popular": "流行",
         "sort_new_and_popular": "新品&流行",
@@ -734,10 +735,12 @@
             "api_keys": "API金鑰",
             "oauth_applications": "OAuth應用程式",
             "thirdparty_analytics": "第三方分析",
-            "delete_account": "刪除帳戶"
+            "delete_account": "刪除帳戶",
+            "security_header": "安全性",
+            "account_data_header": "帳戶和資料"
         },
         "profile": {
-            "language_community_translation": "<s>itch.io由我們社群中的成員們翻譯。</s>部分語言的內容仍不完善。您可以在itch.io上使用自己的語言並對譯文作出修正或提供翻譯幫助。<a>更多資訊</a>",
+            "language_community_translation": "<s>itch.io由我們社群中的成員們翻譯。</s> 部分語言的內容仍不完善。您可以在itch.io上使用自己的語言並對譯文作出修正或提供翻譯幫助。<a>更多資訊</a>",
             "profile_image_description": "將與您的用戶名一同展示在頁面上（顯示為正方形）",
             "account_type_developer": "開發並上架遊戲",
             "disable_animated_gifs": "停用GIF動畫",
@@ -893,7 +896,7 @@
             "percent_off": "{{percent}}% 折扣",
             "payment_summary_with_email": "你在「{{payment_date}}」使用信箱地址「{{email_address}}」以「{{payment_price}}」購買。",
             "payment_summary": "你在「{{payment_date}}」以「{{payment_price}}」的價格購買。",
-            "receipt_support_information": "你也應該收到了含有這個頁面網址的信件。如果你弄丟了這個頁面的網址，你可以透過<a>支援頁面</a>申請再次寄到你的信箱。",
+            "receipt_support_information": "你也應該收到了含有這個頁面網址的信件。如果你弄丟了這個頁面的網址，你可以透過 <a>支援頁面</a>申請再次寄到你的信箱。",
             "access_latest_files_from_this_page": "你隨時都可以從這個頁面取得最新的檔案。",
             "unique_url_for_your_payment": "這個頁面有專屬於你交易結果的網址。",
             "thank_you_for_donating": "感謝你捐贈給「{{product_title}}」。",
@@ -956,9 +959,9 @@
                 "save_vote": "保存投票",
                 "other_participants_can_rate": "其他參賽者將可以為你的作品評分。",
                 "you_will_be_able_to_rate_if_you_submit": "如果你提交作品參賽這個賽事，你就可以為這個參賽作品評分。",
-                "participate_to_rate_message": "若要為這個作品評分，你必須<a>登入 itch.io</a> 並且提交你的參賽作品。任何有帳號的人都可以進行留言。",
-                "sign_up_to_vote": "<a>申請 itch.io 帳號</a>以投票並且留言。",
-                "sign_up_to_rate": "<a>申請 itch.io 帳號</a>以評分並且留言。",
+                "participate_to_rate_message": "若要為這個作品評分，你必須 <a>登入 itch.io</a> 並且提交你的參賽作品。任何有帳號的人都可以進行留言。",
+                "sign_up_to_vote": "<a>申請 itch.io 帳號</a> 以投票並且留言。",
+                "sign_up_to_rate": "<a>申請 itch.io 帳號</a> 以評分並且留言。",
                 "unavailable_to_rate": "你不能為這個作品評分，因為你還沒有提交你的作品。不過你可以在底下進行留言。",
                 "owner_message": "這是你的作品，你不能進行評分。其他參賽者將可以在這裡為你的專案評分。",
                 "not_open_yet": "賽事的投稿尚未結束。評分將於 {{start_date}} 開始。",
@@ -1018,8 +1021,8 @@
             "average_and_median_results": "每個遊戲的平均評分數為 <s>{{average_ratings}}</s> 而中位數為 <s>{{median_ratings}}</s>。",
             "ratings_given_submissions_count": "在 {{vote_start_date}} 到 {{vote_end_date}} 期間內有 <s>{{submission_count}} 個作品</s>（{{percent}}%）獲得了 <s>{{count}} 個評分</s>。",
             "ratings_given_count": "在 {{vote_start_date}} 到 {{vote_end_date}} 期間內有 <s>{{count}} 個評分</s>。",
-            "votes_cast_count": "在 {{vote_start_date}} 到 {{vote_end_date}} 期間內投了 <s>{{count}} 票</s>。",
-            "submissions_summary": "在 {{start_date}} 到 {{end_date}} 期間內有 <s>{{count}} 個作品</s>參賽了。",
+            "votes_cast_count_0": "在 {{vote_start_date}} 到 {{vote_end_date}} 期間內投了 <s>{{count}}票</s>。",
+            "submissions_summary_0": "在 {{start_date}} 到 {{end_date}}期間內有 <s>{{count}} 個作品</s> 參賽了。",
             "results": "結果",
             "sort_by_criteria": "按標準"
         },
@@ -1037,7 +1040,7 @@
             "rated": "已評分"
         },
         "submitter": {
-            "you_can_now_rate_entries": "你現在可以在<a>投稿作品頁面</a>對作品評分",
+            "you_can_now_rate_entries": "你現在可以在 <a>投稿作品頁面</a>對作品評分",
             "submission_is_closed_for_voting": "投稿已結束，現正進行投票中",
             "countdown": {
                 "voting_ends_in": "投票時間剩餘",
@@ -1052,7 +1055,7 @@
             "leave_jam": "退出賽事",
             "joined_instructions": "在賽事開始後回到這個頁面，就可以提交你的專案。",
             "youve_joined": "你已經加入了這個賽事。",
-            "or_leave_jam": "或者<a>退出賽事</a>",
+            "or_leave_jam": "或者 <a>退出賽事</a>",
             "join_jam": "加入賽事"
         },
         "stats": {
@@ -1095,9 +1098,9 @@
             },
             "payment_warning_info": "如果你設定高於 0 的最低價格，就沒有人能夠下載你的專案。<a>編輯帳號</a>",
             "payment_warning_header": "你還沒設定付款資訊",
-            "content_guidelines_info": "在你貼出專案前，請檢視我們的<a>品質指引</a>",
+            "content_guidelines_info": "在你貼出專案前，請檢視我們的 <a>品質指引</a>",
             "content_guidelines_header": "請確保所有人能找到你的頁面",
-            "file_size_limit": "檔案大小限制：{{filesize}}。如果需要更多空間的話，請<a>聯絡我們</a>",
+            "file_size_limit": "檔案大小限制： {{filesize}}。如果需要更多空間的話，請 <a>聯絡我們</a>",
             "add_external_file_button": "加入外部檔案",
             "upload_files_button": "上傳檔案",
             "pricing_header": "定價",
@@ -1307,7 +1310,7 @@
         "manage_submissions_link": "管理你的作品和 Jams",
         "browse_jams_header": "探索 Jams",
         "host_a_jam_button": "發起 Jam",
-        "games_created": "<s>共{{count}}款遊戲</s>在 itch.io 上發起的 Jam 中被開發出來。",
+        "games_created_0": "<s>共{{count}} 款遊戲</s> 在 itch.io 上發起的 Jam 中被開發出來。",
         "page_summary": "itch.io 是一個在線發起與參與 Game Jam 的地方。任何人都可以立即創建並發起一個 Jam。",
         "page_title": "itch.io 上的Game Jam",
         "jams_joined_header": "您參加的 Jam",
