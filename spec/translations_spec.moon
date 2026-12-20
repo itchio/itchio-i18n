@@ -57,10 +57,18 @@ describe "parses", ->
           unless syntax
             error "failed to parse:\n#{text}"
 
-          return if strings == source_strings
+          -- build_translations copies values verbatim, so an empty string renders as blank text
+          if text == ""
+            error "empty translation for '#{key}' in #{filename}, remove the key or translate it"
 
-          -- untranslated entries are dropped by build_translations
-          return if text == ""
+          -- plural forms are numbered from 0 with no gaps
+          plural_base, plural_index = key\match "^(.+)_(%d+)$"
+          if plural_base and tonumber(plural_index) > 0
+            previous_key = "#{plural_base}_#{tonumber(plural_index) - 1}"
+            unless strings[previous_key]
+              error "plural form '#{key}' is missing preceding form '#{previous_key}' in #{filename}"
+
+          return if strings == source_strings
 
           -- is it included in source text?
           singular_key = key\gsub("_%d+$", "")\gsub("_plural$", "")

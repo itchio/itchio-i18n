@@ -667,11 +667,7 @@
             "sticky_flag": "דביק",
             "new_flag": "חדש",
             "started_by_author": "נוצר על ידי {{topic_author}}",
-            "replies_count_2": "<s>{{count}}</s> תגובות",
-            "replies_count_3": "<s>{{count}}</s> תגובות",
-            "no_posts_yet": "אין פוסטים עדיין",
-            "views_count_2": "<s>{{count}}</s> צפיות",
-            "views_count_3": "<s>{{count}}</s> צפיות"
+            "no_posts_yet": "אין פוסטים עדיין"
         },
         "category": {
             "view_this_communitys_rules": "הצג את חוקי הקהילה הזאת...",

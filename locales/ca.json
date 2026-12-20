@@ -556,7 +556,6 @@
             "deleted_post": "Missatge esborrat",
             "post_from_blocked_account": "Missatge d’un compte blocat",
             "edit_blocks": "Edita els blocatges",
-            "edits_count_plural": "({{count}} edicions)",
             "edits_count_0": "({{count}} edició)",
             "edits_count_1": "({{count}} d’edicions)",
             "edits_count_2": "({{count}} edicions)",
@@ -695,7 +694,6 @@
         "edit_order": "Edita l’ordre"
     },
     "browse": {
-        "results_count_plural": "{{count}} resultats",
         "results_count_0": "{{count}} resultat",
         "results_count_1": "{{count}} de resultats",
         "results_count_2": "{{count}} resultats",
@@ -1078,7 +1076,6 @@
             "play_game": "Juga al joc",
             "run_project": "Executa el projecte",
             "score_information": "La puntuació s’ajusta a partir de la puntuació en brut amb el nombre medià de puntuacions per joc a la jam.",
-            "ranked_from_count_plural": "Classificat amb <s>{{count}} puntuacions</s>.",
             "ranked_from_count_0": "Classificat amb <s>{{count}} puntuació</s>.",
             "ranked_from_count_1": "Classificat amb <s>{{count}} de puntuacions</s>.",
             "ranked_from_count_2": "Classificat amb <s>{{count}} puntuacions</s>.",
@@ -1088,7 +1085,6 @@
             "ranked_with_vote_count_2": "Classificat a la posició {{ordinal_rank}} amb {{count}} vots",
             "submitted_by_contributors": "Participació enviada per {{contributors}}",
             "time_remaining_before_deadline": "{{time_duration}} per arribar a la data límit",
-            "rated_by_people_count_plural": "Puntuat per {{count}} persones fins ara",
             "rated_by_people_count_0": "Puntuat per {{count}} persona fins ara",
             "rated_by_people_count_1": "Puntuat per {{count}} de persones fins ara",
             "rated_by_people_count_2": "Puntuat per {{count}} persones fins ara",

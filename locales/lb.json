@@ -1,7 +1,6 @@
 {
     "layout": {
         "header": {
-            "game_jams": "",
             "bundles": "Päck",
             "feed_unseen_count": "{{count}} nei",
             "feed_unseen_count_plural": "{{count}} nei",
