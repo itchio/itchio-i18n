@@ -59,6 +59,9 @@ describe "parses", ->
 
           return if strings == source_strings
 
+          -- untranslated entries are dropped by build_translations
+          return if text == ""
+
           -- is it included in source text?
           singular_key = key\gsub("_%d+$", "")\gsub("_plural$", "")
           source_text = source_strings[singular_key] or source_strings[singular_key.."_plural"]
