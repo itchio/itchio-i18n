@@ -451,6 +451,9 @@
             "sticky_flag": "Fijado",
             "new_flag": "Nuevo",
             "started_by_author": "Iniciado por {{topic_author}}",
+            "replies_count_0": "<s>{{count}}</s> respuesta",
+            "replies_count_1": "<s>{{count}}</s> de respuestas",
+            "replies_count_2": "<s>{{count}}</s> respuestas",
             "no_posts_yet": "No hay publicaciones aún",
             "no_replies_yet": "Aún no hay respuestas"
         }
@@ -1042,7 +1045,10 @@
         "about_this_project_label": "Acerca de este proyecto",
         "dialog_title": "Agregar {{project_title}} a la colección",
         "add_reason": "Agrega este proyecto a una colección para guardarlo para más adelante.",
-        "already_in_collections": "Este proyecto ya está en las siguientes colecciones:"
+        "already_in_collections": "Este proyecto ya está en las siguientes colecciones:",
+        "count_items_0": "{{count}} elemento",
+        "count_items_1": "{{count}} de elementos",
+        "count_items_2": "{{count}} elementos"
     },
     "game_grid": {
         "in_bundle": "En el paquete"
@@ -1303,6 +1309,9 @@
     },
     "jams": {
         "page_title": "Game Jams en itch.io",
+        "games_created_0": "Se ha creado <s>{{count}} juego</s> para jams alojados en itch.io.",
+        "games_created_1": "Se han creado <s>{{count}} de juegos</s> para jams alojados en itch.io.",
+        "games_created_2": "Se han creado <s>{{count}} juegos</s> para jams alojados en itch.io.",
         "host_a_jam_button": "Organiza una jam",
         "jams_created_header": "Jams que has creado",
         "jams_joined_header": "Jams a los que te has unido",
@@ -1328,6 +1337,14 @@
         "profile_notice": {
             "description": "Su cuenta no tiene una imagen de perfil, agregue una para que sea más fácil para otros identificarlo de un vistazo!",
             "add_a_profile_image": "Agregar una imagen de perfil"
+        },
+        "event": {
+            "collection_summary_0": "Una colección con {{count}} elemento.",
+            "collection_summary_1": "Una colección con {{count}} de elementos.",
+            "collection_summary_2": "Una colección con {{count}} elementos.",
+            "collection_added_count_0": "Se agregó {{count}} elemento.",
+            "collection_added_count_1": "Se agregaron {{count}} de elementos.",
+            "collection_added_count_2": "Se agregaron {{count}} elementos."
         },
         "filter_ratings_tab": "Calificaciones",
         "filter_own_activity_tab": "Mi propia actividad",
