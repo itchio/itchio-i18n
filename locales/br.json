@@ -539,7 +539,6 @@
             "deleted_post": "Kemennadenn dilamet",
             "post_from_blocked_account": "Embannet gant ur gont stanket",
             "edit_blocks": "Embann roll ar re stanket",
-            "edits_count_plural": "({{count}} embann)",
             "edits_count_0": "({{count}} embann)",
             "edits_count_1": "({{count}} embann)",
             "edits_count_2": "({{count}} embann)",
@@ -684,7 +683,6 @@
         "remove_confirm": "Sur oc'h e fell deoc'h dilemel an dra-se eus an dastumadeg"
     },
     "browse": {
-        "results_count_plural": "{{count}} a zisoc'hoù",
         "results_count_0": "{{count}} disoc'h",
         "results_count_1": "{{count}} zisoc'h",
         "results_count_2": "{{count}} disoc'h",

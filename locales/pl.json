@@ -368,7 +368,6 @@
             "deleted_post": "Usunięty post",
             "post_from_blocked_account": "Post z zablokowanego konta",
             "edit_blocks": "Edytuj blok",
-            "edits_count_plural": "({{count}} edycji)",
             "edits_count_0": "{{count}} edycja",
             "edits_count_1": "{{count}} edycje",
             "edits_count_2": "{{count}} edycji",
@@ -695,7 +694,6 @@
         "edit_order": "Edytuj zamówienie"
     },
     "browse": {
-        "results_count_plural": "{{count}} wyników",
         "results_count_0": "{{count}} wynik",
         "results_count_1": "{{count}} wyniki",
         "results_count_2": "{{count}} wyników",
@@ -1078,7 +1076,6 @@
             "play_game": "Zagraj",
             "run_project": "Rozpocznij projekt",
             "score_information": "Wynik jest dostosowany ze wstępnego wyniku, przy pomocy mediany ocen na grę w Jamie.",
-            "ranked_from_count_plural": "Sklasyfikowane na podstawie <s>{{count}} ocen</s>.",
             "ranked_from_count_0": "Sklasyfikowane na podstawie <s>{{count}} oceny</s>.",
             "ranked_from_count_1": "Sklasyfikowane na podstawie <s>{{count}} ocen</s>.",
             "ranked_from_count_2": "Sklasyfikowane na podstawie <s>{{count}} ocen</s>.",
@@ -1088,7 +1085,6 @@
             "ranked_with_vote_count_2": "Miejsce {{ordinal_rank}} z {{count}} głosami",
             "submitted_by_contributors": "Zgłoszone od {{contributors}}",
             "time_remaining_before_deadline": "{{time_duration}} przed końcem czasu",
-            "rated_by_people_count_plural": "Ocenione przez {{count}} osób, do tej pory",
             "rated_by_people_count_0": "Ocenione przez {{count}} osobę, do tej pory",
             "rated_by_people_count_1": "Ocenione przez {{count}} osoby, do tej pory",
             "rated_by_people_count_2": "Ocenione przez {{count}} osób, do tej pory",

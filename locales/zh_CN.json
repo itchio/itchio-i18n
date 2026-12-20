@@ -535,10 +535,8 @@
             "play_game": "开始游戏",
             "score_information": "分数已经根据Game Jam中的评分中位数进行调整。",
             "run_project": "运行",
-            "ranked_from_count_plural": "依据<s>{{count}}个评分</s>排名。",
             "ranked_from_count_0": "依据<s>{{count}}个评分</s>排名。",
             "time_remaining_before_deadline": "距截止还剩{{time_duration}}",
-            "rated_by_people_count_plural": "{{count}}人已评测",
             "rated_by_people_count_0": "{{count}}人已评测",
             "rate_submission": {
                 "vote": "投票",
@@ -936,7 +934,6 @@
             "deleted_post": "帖子已删除",
             "post_from_blocked_account": "本发布者已被你拉黑",
             "edit_blocks": "编辑黑名单",
-            "edits_count_plural": "（已被编辑{{count}}次）",
             "edits_count_0": "（已被编辑{{count}}次）",
             "reply": "回复",
             "like": "点赞",
@@ -1067,7 +1064,6 @@
         "remove_confirm": "是否从收藏夹移除此项目"
     },
     "browse": {
-        "results_count_plural": "{{count}}个结果",
         "results_count_0": "{{count}}个结果",
         "sort_popular": "最热门",
         "sort_new_and_popular": "最热门新品",

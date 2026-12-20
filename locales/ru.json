@@ -556,7 +556,6 @@
             "deleted_post": "Удалённая публикация",
             "post_from_blocked_account": "Публикация от заблокированной учётной записи",
             "edit_blocks": "Изменить блокировки",
-            "edits_count_plural": "({{count}} правок)",
             "edits_count_0": "({{count}} правка)",
             "edits_count_1": "({{count}} правки)",
             "edits_count_2": "({{count}} правок)",
@@ -695,7 +694,6 @@
         "edit_order": "Изменить порядок"
     },
     "browse": {
-        "results_count_plural": "{{count}} результата(-ов)",
         "results_count_0": "{{count}} результат",
         "results_count_1": "{{count}} результата",
         "results_count_2": "{{count}} результатов",
@@ -1078,7 +1076,6 @@
             "play_game": "Играть",
             "run_project": "Запустить",
             "score_information": "Конечный счёт формируется из промежуточного на основе медианы от оценок всех игр в геймджеме.",
-            "ranked_from_count_plural": "На основе <s>{{count}} оценок</s>.",
             "ranked_from_count_0": "На основе <s>{{count}} оценки</s>.",
             "ranked_from_count_1": "На основе <s>{{count}} оценок</s>.",
             "ranked_from_count_2": "На основе <s>{{count}} оценок</s>.",
@@ -1088,7 +1085,6 @@
             "ranked_with_vote_count_2": "{{ordinal_rank}} место с {{count}} голосами",
             "submitted_by_contributors": "Отправлено {{contributors}}",
             "time_remaining_before_deadline": "{{time_duration}} до окончания геймджема",
-            "rated_by_people_count_plural": "Уже оценено {{count}} людьми",
             "rated_by_people_count_0": "Уже оценено {{count}} человеком",
             "rated_by_people_count_1": "Уже оценено {{count}} людьми",
             "rated_by_people_count_2": "Уже оценено {{count}} людьми",

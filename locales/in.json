@@ -550,7 +550,6 @@
             "deleted_post": "Postingan yang dihapus",
             "post_from_blocked_account": "Posting dari akun yang diblokir",
             "edit_blocks": "Atur pemblokiran",
-            "edits_count_plural": "(diubah {{count}} kali)",
             "edits_count_0": "(diubah {{count}} kali)",
             "reply": "Balasan",
             "like": "Suka",
@@ -686,7 +685,6 @@
             "suggest_description_for_this_tag": "Sarankan deskripsi untuk tag ini"
         },
         "filter_group_platform": "Platform",
-        "results_count_plural": "{{count}} hasil",
         "results_count_0": "{{count}} hasil",
         "sort_popular": "Populer",
         "sort_new_and_popular": "Baru & Populer",
@@ -1046,13 +1044,11 @@
             "downloads": "Unduhan",
             "play_game": "Mainkan game",
             "run_project": "Jalankan proyek",
-            "ranked_from_count_plural": "Peringkat dari <s>{{count}} rating</s>.",
             "ranked_from_count_0": "Peringkat dari <s>{{count}} rating</s>.",
             "results_header": "Hasil",
             "ranked_with_vote_count": "Peringkat {{ordinal_rank}} dengan {{count}} suara",
             "submitted_by_contributors": "Dikirimkan oleh {{contributors}}",
-            "time_remaining_before_deadline": "{{time_duration}} sebelum tenggat waktu",
-            "rated_by_people_count_plural": "Dinilai oleh {{count}} orang sejauh ini"
+            "time_remaining_before_deadline": "{{time_duration}} sebelum tenggat waktu"
         },
         "header": {
             "hosted_by": "Diselenggarakan oleh {{hosts}}",

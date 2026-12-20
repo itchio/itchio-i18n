@@ -610,8 +610,7 @@
         "sort_popular": "פופולרי",
         "results_count_0": "תוצאה אחת",
         "results_count_1": "שתי תוצאות",
-        "results_count_2": "{{count}} תוצאות",
-        "results_count_plural": "{{count}} תוצאות"
+        "results_count_2": "{{count}} תוצאות"
     },
     "library": {
         "download_button": "הורד",
@@ -745,7 +744,6 @@
             "edits_count_0": "(עריכה אחת)",
             "edits_count_1": "(שתי עריכות)",
             "edits_count_2": "({{count}} עריכות)",
-            "edits_count_plural": "({{count}} עריכות)",
             "edit_blocks": "ערוך בלוקים",
             "post_from_blocked_account": "פרסום ממשתמש חסום",
             "deleted_post": "פרסום מחוק"

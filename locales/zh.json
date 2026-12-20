@@ -431,8 +431,7 @@
         "results_count_0": "{{count}}个结果",
         "filter_everything_else": "其他",
         "filter_group_player_count": "玩家数量",
-        "no_results_found": "未找到结果",
-        "results_count_plural": "{{count}}个结果"
+        "no_results_found": "未找到结果"
     },
     "collection": {
         "remove_confirm": "您确定要从本收藏夹中移除此项吗",
@@ -565,8 +564,7 @@
             "edits_count_0": "（已被编辑{{count}}次）",
             "edit_blocks": "编辑黑名单",
             "post_from_blocked_account": "发布者已被你拉黑",
-            "deleted_post": "帖子已删除",
-            "edits_count_plural": "（已被编辑{{count}}次）"
+            "deleted_post": "帖子已删除"
         },
         "topic": {
             "create_related_topic": "如果您要发表相关内容，请考虑<a>在 {{category_name}} 中创建一个新主题</a>。",
@@ -926,9 +924,7 @@
             "results_table_score": "得分",
             "results_table_votes": "票数",
             "results_table_rank": "名次",
-            "results_table_criteria": "标准",
-            "ranked_from_count_plural": "依据<s>{{count}}个评分</s>排名。",
-            "rated_by_people_count_plural": "已有{{count}}人评分"
+            "results_table_criteria": "标准"
         },
         "results": {
             "submissions": {

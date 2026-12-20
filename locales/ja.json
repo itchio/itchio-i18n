@@ -586,7 +586,6 @@
             "deleted_post": "削除された投稿",
             "post_from_blocked_account": "ブロックされたアカウントからの投稿",
             "edit_blocks": "ブロックを編集",
-            "edits_count_plural": "（更新数{{count}}回）",
             "edits_count_0": "（更新数：{{count}}回）",
             "reply": "返信",
             "like": "いいね",
@@ -762,7 +761,6 @@
             "toggle_more_options": "選択肢表示数の切り替え",
             "clear_filter": "条件をクリア"
         },
-        "results_count_plural": "検索結果{{count}}件",
         "results_count_0": "検索結果{{count}}件",
         "sort_most_recent": "新作",
         "sort": "並び替え",

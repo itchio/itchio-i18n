@@ -548,7 +548,6 @@
             "deleted_post": "Bài đăng đã xóa",
             "post_from_blocked_account": "Bài đăng từ tài khoản đã chặn",
             "edit_blocks": "Chỉnh sửa chặn",
-            "edits_count_plural": "({{count}} lần chỉnh sửa)",
             "edits_count_0": "({{count}} lần chỉnh sửa)",
             "reply": "Trả lời",
             "like": "Thích",
@@ -678,7 +677,6 @@
     "browse": {
         "sort_popular": "Nổi bật",
         "sort_new_and_popular": "Mới & Nổi bật",
-        "results_count_plural": "{{count}} kết quả",
         "sort_top_sellers": "Bán chạy nhất",
         "sort_top_rated": "Xếp hạng cao nhất",
         "sort_most_recent": "Gần đây nhất",
@@ -1056,7 +1054,6 @@
             "ranked_from_count_0": "Đã xếp hạng từ <s>{{count}} đánh giá</s>.",
             "ranked_with_vote_count": "Đã xếp hạng {{ordinal_rank}} với {{count}} lượt bình chọn",
             "time_remaining_before_deadline": "{{time_duration}} trước hạn chốt",
-            "rated_by_people_count_plural": "Đã được đánh giá bởi {{count}} người đến nay",
             "rated_by_people_count_0": "Đã được đánh giá bởi {{count}} người đến nay",
             "remove_this_submission_button": "Xóa bỏ mục thi này",
             "score_information": "Điểm số được điều chỉnh từ điểm số thô dựa vào số đánh giá trung vi mỗi trò chơi trong jam này."

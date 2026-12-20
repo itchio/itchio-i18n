@@ -619,7 +619,6 @@
             "deleted_post": "Видалений допис",
             "post_from_blocked_account": "Допис заблокованого обл. запису",
             "edit_blocks": "Редагувати блокування",
-            "edits_count_plural": "({{count}} редагувань)",
             "reply": "Відповісти",
             "like": "Уподобати",
             "edit": "Редагувати",
@@ -633,9 +632,9 @@
             "suspended_account": "Призупинений обліковий запис",
             "pinned_reply": "Закріплена відповідь",
             "pinned_post": "Закріплений допис",
-            "edits_count_0": "{{count}} редагування)",
-            "edits_count_1": "{{count}} редагування)",
-            "edits_count_2": "{{count}} редагувань)",
+            "edits_count_0": "({{count}} редагування)",
+            "edits_count_1": "({{count}} редагування)",
+            "edits_count_2": "({{count}} редагувань)",
             "edited": "(відредаговано)",
             "view_more_in_thread": "Переглянути більше у гілці",
             "post_from_suspended_account": "Допис призупиненого обл. запису"
@@ -708,7 +707,6 @@
         }
     },
     "browse": {
-        "results_count_plural": "{{count}} результатів",
         "sort_popular": "Популярне",
         "sort_new_and_popular": "Нове та популярне",
         "sort_top_sellers": "Хіти продажів",
@@ -1074,11 +1072,9 @@
             "downloads": "Завантаження",
             "play_game": "Грати",
             "run_project": "Запустити",
-            "ranked_from_count_plural": "На основі <s>{{count}} оцінок</s>.",
             "results_header": "Результати",
             "submitted_by_contributors": "Подано {{contributors}}",
             "time_remaining_before_deadline": "{{time_duration}} до закінчення",
-            "rated_by_people_count_plural": "Наразі оцінено {{count}} людьми",
             "rate_submission": {
                 "vote": "Проголосувати",
                 "private_field": "(приватний)",

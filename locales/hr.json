@@ -693,7 +693,6 @@
             "edits_count_0": "({{count}} uređivanje)",
             "edits_count_1": "({{count}} uređivanja)",
             "edits_count_2": "({{count}} uređivanja)",
-            "edits_count_plural": "({{count}} uređivanja)",
             "edit_blocks": "Uredi blokove",
             "post_from_blocked_account": "Objava blokiranog računa",
             "deleted_post": "Obrisana objava"

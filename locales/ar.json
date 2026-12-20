@@ -565,7 +565,6 @@
             "create_related_topic": "إذا كان لديك شيء يتعلق بالموضوع، فقم <a>بإنشاء موضوع في {{category_name}}</a>."
         },
         "post_list": {
-            "edits_count_plural": "({{count}} تعديل)",
             "reply": "رد",
             "like": "إعجاب",
             "edit": "تعديل",
@@ -726,7 +725,6 @@
             "clear_filter": "إخلاء المصفي",
             "toggle_more_options": "إظهار إعدادات أكثر"
         },
-        "results_count_plural": "{{count}} نتيجة",
         "upload_your_project": "<a>حمّل مشروعك</a> إلى itch.io لعرضه هنا.",
         "related_collections": "المجموعات المتعلقة",
         "filter_by_tag": "تصفية عن طريق العلامة",
@@ -1080,7 +1078,6 @@
             "score_information": "يتم تعديل النتيجة من النتيجة الأولية بمتوسط عدد التصنيفات لكل لعبة في الكوم.",
             "submitted_by_contributors": "تمت المشاركة عن طريق {{contributors}}",
             "time_remaining_before_deadline": "{{time_duration}} قبل إنتهاء موعد التسليم",
-            "rated_by_people_count_plural": "تم التقييم بواسطة {{count}} من الأشخاص حتى الآن",
             "rate_submission": {
                 "vote": "تصويت",
                 "private_field": "(خاص)",
@@ -1118,8 +1115,7 @@
             "rated_by_people_count_2": "تم التقييم بواسطة {{count}} من الأشخاص حتى الآن",
             "rated_by_people_count_3": "تم التقييم بواسطة {{count}} من الأشخاص حتى الآن",
             "rated_by_people_count_4": "تم التقييم بواسطة {{count}} من الأشخاص حتى الآن",
-            "rated_by_people_count_5": "تم التقييم بواسطة {{count}} من الأشخاص حتى الآن",
-            "ranked_from_count_plural": "تم تقييمه بناءً علي <s> عدد {{count}} تقييم </s>."
+            "rated_by_people_count_5": "تم التقييم بواسطة {{count}} من الأشخاص حتى الآن"
         },
         "stats": {
             "joined": "انضموا",

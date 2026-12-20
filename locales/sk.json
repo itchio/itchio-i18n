@@ -606,7 +606,6 @@
             "edits_count_0": "({{count}} úprava)",
             "edits_count_1": "({{count}} úprav)",
             "edits_count_2": "({{count}} úprav)",
-            "edits_count_plural": "(počet úprav: {{count}})",
             "edit_blocks": "Upravte bloky",
             "post_from_blocked_account": "Príspevok zo zablokovaného účtu",
             "deleted_post": "Príspevok bol odstránený"
@@ -845,7 +844,6 @@
         "results_count_0": "{{count}} výsledok",
         "results_count_1": "{{count}} výsledky",
         "results_count_2": "{{count}} výsledkov",
-        "results_count_plural": "{{count}} výsledkov",
         "no_results_found": "Neboli nájdene žiadne výsledky",
         "filter_group_player_count": "Počet hráčov"
     },
@@ -938,7 +936,6 @@
             "rated_by_people_count_0": "Zatiaľ to ohodnotil {{count}} človek",
             "rated_by_people_count_1": "Zatiaľ to ohodnotili {{count}} ľudia",
             "rated_by_people_count_2": "Zatiaľ to ohodnotilo {{count}} ľudí",
-            "rated_by_people_count_plural": "Zatiaľ hodnotené {{count}} ľuďmi",
             "time_remaining_before_deadline": "{{time_duration}} pred konečným termínom",
             "submitted_by_contributors": "Odovzdali: {{contributors}}",
             "results_header": "Výsledky",

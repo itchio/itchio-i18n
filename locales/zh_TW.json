@@ -535,7 +535,6 @@
             "deleted_post": "已刪除的文章",
             "post_from_blocked_account": "文章作者已被封鎖",
             "edit_blocks": "編輯塊",
-            "edits_count_plural": "(已編輯{{count}}次)",
             "edits_count_0": "（已編輯 {{count}} 次）",
             "edit": "編輯",
             "view_more_in_thread": "檢視更多",
@@ -670,7 +669,6 @@
         "sort_popular": "流行",
         "sort_new_and_popular": "新品&流行",
         "view_all_tags": "檢視全部標籤",
-        "results_count_plural": "{{count}}個結果",
         "results_count_0": "{{count}} 個結果",
         "sort_top_sellers": "最暢銷",
         "sort_top_rated": "最高評價",
@@ -994,9 +992,7 @@
             "results_table_score": "分數",
             "results_table_votes": "票數",
             "results_table_rank": "排名",
-            "results_table_criteria": "標準",
-            "ranked_from_count_plural": "根據<s>{{count}}則評分</s>排名。",
-            "rated_by_people_count_plural": "已有 {{count}} 人評分"
+            "results_table_criteria": "標準"
         },
         "screenshots": {
             "loading_more": "載入更多螢幕截圖…",

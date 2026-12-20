@@ -897,6 +897,7 @@
             "results_table_votes": "Hääled",
             "results_table_rank": "Koht",
             "edit_this_submission_button": "Muutke seda esitust",
+            "ranked_from_count": "Reastatud <s>{{count}} hinnangust</s>.",
             "ranked_from_count_plural": "Reastatud <s>{{count}} hinnangust</s>.",
             "run_project": "Käivita projekt",
             "play_game": "Mängi mängu",

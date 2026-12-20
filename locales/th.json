@@ -266,7 +266,6 @@
         "filter_group_tools": "เครื่องมือและเอนจิน",
         "fresh_description": "ค้นหาชุดโปรเจกต์ที่มีการอัปเดตอย่างสม่ำเสมอจากคอลเลคชันที่คัดสรรโดยสมาชิกของเรา อย่าลืมกลับมาตรวจสอบสิ่งใหม่ๆ เพิ่มเติม",
         "filter_everything_else": "ทุกอย่างที่มี",
-        "results_count_plural": "พบ ­{{count}} รายการ",
         "filter_group_player_count": "จำนวนผู้เล่น",
         "no_results_found": "ไม่มีผลลัพธ์"
     },
@@ -803,7 +802,6 @@
             "pinned_reply": "การตอบกลับที่ปักหมุดไว้",
             "pinned_post": "การโพสต์ที่ปักหมุดไว้",
             "edit_blocks": "แก้ไขบล็อก",
-            "edits_count_plural": "(แก้ไข {{count}} ครั้ง)",
             "edits_count_0": "(แก้ไข {{count}} ครั้ง)",
             "like": "ชื่นชอบ",
             "view_more_in_thread": "ดูเพิ่มเติมในเธรด",
@@ -1072,9 +1070,7 @@
             },
             "view_project_page": "ดูหน้า โปรเจกต์",
             "view_game_page": "ดูหน้า เกม",
-            "results_table_votes": "โหวต",
-            "ranked_from_count_plural": "เรียงลำดับจาก<s>การให้คะแนน {{count}} รายการ</s>",
-            "rated_by_people_count_plural": "ให้คะแนนโดยผู้ใช้ {{count}} คน"
+            "results_table_votes": "โหวต"
         },
         "screenshots": {
             "empty_message": "ยังไม่มีการอัปโหลดภาพหน้าจอใดๆ",
