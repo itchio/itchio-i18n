@@ -17,7 +17,9 @@
             "games": "Trò chơi",
             "feed": "Bảng tin",
             "notifications_count": "{{count}} thông báo",
+            "notifications_count_plural": "{{count}} thông báo",
             "feed_unseen_count": "{{count}} chưa đọc",
+            "feed_unseen_count_plural": "{{count}} chưa đọc",
             "browse": "Khám phá",
             "jams": "Jam",
             "sales": "Khuyến mãi",
@@ -326,6 +328,7 @@
     "search": {
         "view_all_tags": "Xem tất cả các nhãn",
         "published_count": "{{count}} dự án",
+        "published_count_plural": "{{count}} dự án",
         "search_results_for_query": "Kết quả tìm kiếm cho '{{query}}'",
         "browse_all_games": "Khám phá tất cả trò chơi",
         "creators": "Nhà sáng tạo:"
@@ -507,6 +510,7 @@
         "post_first_topic": "Đăng chủ đề đầu tiên",
         "community_header": "Cộng đồng",
         "community_posts_count": "{{count}} bài đăng",
+        "community_posts_count_plural": "{{count}} bài đăng",
         "more_information": "Thêm thông tin",
         "install_instructions": "Hướng dẫn cài đặt",
         "download_header": "Tải xuống"
@@ -548,7 +552,8 @@
             "deleted_post": "Bài đăng đã xóa",
             "post_from_blocked_account": "Bài đăng từ tài khoản đã chặn",
             "edit_blocks": "Chỉnh sửa chặn",
-            "edits_count_0": "({{count}} lần chỉnh sửa)",
+            "edits_count": "({{count}} lần chỉnh sửa)",
+            "edits_count_plural": "({{count}} lần chỉnh sửa)",
             "reply": "Trả lời",
             "like": "Thích",
             "delete_topic": "Xóa chủ đề",
@@ -578,6 +583,7 @@
         "category": {
             "create_first_topic_button": "Tạo chủ đề đầu tiên",
             "topics_count": "{{count}} chủ đề",
+            "topics_count_plural": "{{count}} chủ đề",
             "empty_message": "Hiện không có chủ đề nào",
             "search_community_label": "Tìm kiếm cộng đồng",
             "subscribe_to_new_topics": "Theo dõi những chủ đề mới",
@@ -614,6 +620,7 @@
         },
         "topic_list": {
             "replies_count": "<s>{{count}}</s> bài trả lời",
+            "replies_count_plural": "<s>{{count}}</s> bài trả lời",
             "new_flag": "Mới",
             "started_by_author": "đã bắt đầu bởi {{topic_author}}",
             "sticky_flag": "Đã dán",
@@ -621,6 +628,7 @@
             "list_header_topic_title": "Chủ đề",
             "list_header_last_post": "Bài đăng gần nhất",
             "views_count": "<s>{{count}}</s> lượt xem",
+            "views_count_plural": "<s>{{count}}</s> lượt xem",
             "no_posts_yet": "Chưa có bài đăng nào cả",
             "no_replies_yet": "Chưa có câu trả lời"
         }
@@ -713,7 +721,8 @@
             "clear_filter": "Xóa bộ lọc"
         },
         "filter_everything_else": "Tất cả những thứ còn lại",
-        "results_count_0": "{{count}} kết quả",
+        "results_count": "{{count}} kết quả",
+        "results_count_plural": "{{count}} kết quả",
         "upload_your_project": "<a>Đăng tải dự án của bạn</a> lên itch.io để cho nó hiển thị ở đây."
     },
     "browse_tags": {
@@ -968,6 +977,7 @@
             "jam_is_now_over": "Jam này đã kết thúc. Nó đã chạy từ {{start_date}} đến {{end_date}}.",
             "view_results": "Xem kết quả",
             "view_entries": "Xem {{count}} mục thi",
+            "view_entries_plural": "Xem {{count}} mục thi",
             "submission_is_closed_for_voting": "Quá trình gửi đã được đóng và hiện đang tiến hành bỏ phiếu",
             "or_leave_jam": "hoặc <a>rời jam</a>",
             "joined_instructions": "Hãy quay lại trang này sau khi jam bắt đầu để gửi dự án của bạn.",
@@ -988,10 +998,14 @@
         },
         "results": {
             "votes_cast_count": "<s>{{count}}</s> lượt bình chọn đã được gửi giữa {{vote_start_date}} đến {{vote_end_date}}.",
+            "votes_cast_count_plural": "<s>{{count}}</s> lượt bình chọn đã được gửi giữa {{vote_start_date}} đến {{vote_end_date}}.",
             "results": "Kết quả",
             "submissions_summary": "<s>{{count}} mục thi</s> đã được gửi giữa {{start_date}} đến {{end_date}}.",
+            "submissions_summary_plural": "<s>{{count}} mục thi</s> đã được gửi giữa {{start_date}} đến {{end_date}}.",
             "ratings_given_count": "<s>{{count}} đánh giá</s> đã được gửi giữa {{vote_start_date}} đến {{vote_end_date}}.",
+            "ratings_given_count_plural": "<s>{{count}} đánh giá</s> đã được gửi giữa {{vote_start_date}} đến {{vote_end_date}}.",
             "ratings_given_submissions_count": "<s>{{count}} đánh giá</s> đã được gửi đến <s>{{submission_count}} mục thi</s> ({{percent}}%) giữa {{vote_start_date}} đến {{vote_end_date}}.",
+            "ratings_given_submissions_count_plural": "<s>{{count}} đánh giá</s> đã được gửi đến <s>{{submission_count}} mục thi</s> ({{percent}}%) giữa {{vote_start_date}} đến {{vote_end_date}}.",
             "average_and_median_results": "Số đánh giá trung bình mỗi trò chơi là <s>{{average_ratings}}</s> và số trung vi của nó là <s>{{median_ratings}}</s>.",
             "empty_message": "Hiện chưa có kết quả khả dụng, hãy quay lại sau",
             "empty_page_message": "Không có kết quả trên trang này",
@@ -1003,11 +1017,15 @@
                 "view_submission_page": "Xem trang đệ trình",
                 "ranked": "Đã xếp hạng {{ordinal_rank}}",
                 "ranked_vote_count": "Đã xếp hạng {{ordinal_rank}} với {{count}} lượt bình chọn",
+                "ranked_vote_count_plural": "Đã xếp hạng {{ordinal_rank}} với {{count}} lượt bình chọn",
                 "ranked_criteria": "Đã xếp hạng {{ordinal_rank}} trong {{criteria_name}}",
                 "ranked_criteria_rating_count": "Đã xếp hạng {{ordinal_rank}} trong {{criteria_name}} với {{count}} đánh giá",
+                "ranked_criteria_rating_count_plural": "Đã xếp hạng {{ordinal_rank}} trong {{criteria_name}} với {{count}} đánh giá",
                 "ranked_score": "Điểm số: {{score}}",
                 "ranked_rating_count": "Đã xếp hạng {{ordinal_rank}} với {{count}} đánh giá",
-                "ranked_criteria_vote_count": "Đã xếp hạng {{ordinal_rank}} trong {{criteria_name}} với {{count}} lượt bình chọn"
+                "ranked_rating_count_plural": "Đã xếp hạng {{ordinal_rank}} với {{count}} đánh giá",
+                "ranked_criteria_vote_count": "Đã xếp hạng {{ordinal_rank}} trong {{criteria_name}} với {{count}} lượt bình chọn",
+                "ranked_criteria_vote_count_plural": "Đã xếp hạng {{ordinal_rank}} trong {{criteria_name}} với {{count}} lượt bình chọn"
             }
         },
         "submission": {
@@ -1051,10 +1069,13 @@
             "downloads": "Lượt tải về",
             "play_game": "Chơi trò chơi",
             "run_project": "Chạy dự án",
-            "ranked_from_count_0": "Đã xếp hạng từ <s>{{count}} đánh giá</s>.",
+            "ranked_from_count": "Đã xếp hạng từ <s>{{count}} đánh giá</s>.",
+            "ranked_from_count_plural": "Đã xếp hạng từ <s>{{count}} đánh giá</s>.",
             "ranked_with_vote_count": "Đã xếp hạng {{ordinal_rank}} với {{count}} lượt bình chọn",
+            "ranked_with_vote_count_plural": "Đã xếp hạng {{ordinal_rank}} với {{count}} lượt bình chọn",
             "time_remaining_before_deadline": "{{time_duration}} trước hạn chốt",
-            "rated_by_people_count_0": "Đã được đánh giá bởi {{count}} người đến nay",
+            "rated_by_people_count": "Đã được đánh giá bởi {{count}} người đến nay",
+            "rated_by_people_count_plural": "Đã được đánh giá bởi {{count}} người đến nay",
             "remove_this_submission_button": "Xóa bỏ mục thi này",
             "score_information": "Điểm số được điều chỉnh từ điểm số thô dựa vào số đánh giá trung vi mỗi trò chơi trong jam này."
         },
@@ -1231,6 +1252,7 @@
     "add_to_collection": {
         "add_reason": "Thêm dự án này vào một bộ sưu tập để lưu nó để dành sau.",
         "count_items": "{{count}} mục",
+        "count_items_plural": "{{count}} mục",
         "add_to_existing": "Thêm vào bộ sưu tập hiện có",
         "private_collection_title": "[Riêng tư] {{title}}",
         "add_to_new": "Thêm vào bộ sưu tập mới có tiêu đề",
@@ -1259,6 +1281,7 @@
         "browse_in_progress": "Đang diễn ra",
         "count_joined": "{{count}} đã tham gia",
         "games_created": "<s>{{count}} trò chơi</s> đã được tạo cho các jam được tổ chức trên itch.io.",
+        "games_created_plural": "<s>{{count}} trò chơi</s> đã được tạo cho các jam được tổ chức trên itch.io.",
         "host_or_explore_links": "<1>Tổ chức jam của bạn</1> hoặc <2>Khám phá tất cả jam</2>"
     },
     "feed": {
@@ -1289,7 +1312,9 @@
         },
         "event": {
             "collection_summary": "Một bộ sưu tập với {{count}} mục.",
-            "collection_added_count": "Đã thêm {{count}} mục."
+            "collection_summary_plural": "Một bộ sưu tập với {{count}} mục.",
+            "collection_added_count": "Đã thêm {{count}} mục.",
+            "collection_added_count_plural": "Đã thêm {{count}} mục."
         },
         "filter_collections_tab": "Các bộ sưu tập",
         "manage_my_games_button": "Quản lí trò chơi của tôi",
