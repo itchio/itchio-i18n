@@ -675,7 +675,7 @@
         "edit_blurb": "광고 편집",
         "blurb_author_says": "{{author}}의 말",
         "remove_confirm": "정말로 이걸 모음집에서 삭제하시겠습니까",
-        "edit_order": "주문 수정"
+        "edit_order": "순서 편집"
     },
     "browse": {
         "results_count_0": "결과 {{count}}개",

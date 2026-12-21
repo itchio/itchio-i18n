@@ -88,7 +88,7 @@
         "people_to_follow": "为你推荐的开发者",
         "view_all_games_on_sale": "更多",
         "more_featured_games": "更多特色游戏",
-        "game_dev_on_sale": "的游戏资源<1>特惠中</1>",
+        "game_dev_on_sale": "游戏开发资源<1>特惠中</1>",
         "view_all_on_sale": "更多",
         "people_to_follow_description": "你可能对这些开发者感兴趣。<a>查看原因</a>",
         "latest_featured_games": "最新特色游戏",
@@ -120,7 +120,7 @@
             "assets": "游戏资源",
             "game_mod": "游戏 Mod",
             "physical_game": "非电子游戏",
-            "soundtrack": "画册与原声集",
+            "soundtrack": "专辑与原声集",
             "other": "其它",
             "tool": "实用工具",
             "comic": "漫画",
@@ -162,7 +162,7 @@
             "days": "需要几天或以上"
         },
         "forms": {
-            "required": "已接受",
+            "required": "必填",
             "save": "保存",
             "email_address": "邮箱",
             "submit": "提交",
@@ -223,7 +223,7 @@
             "public": "公开"
         },
         "view_more": "更多",
-        "dismiss": "拒绝",
+        "dismiss": "忽略",
         "release_statuses": {
             "released": "已发布",
             "in_development": "开发中",
@@ -506,7 +506,7 @@
     },
     "jam": {
         "results": {
-            "average_and_median_results": "每个作品平均评分：<s>{{average_ratings}}</s>；评分中位数：<s>{{median_ratings}}</s>。",
+            "average_and_median_results": "平均每个游戏获得<s>{{average_ratings}}</s>个评分，中位数为<s>{{median_ratings}}</s>个。",
             "results": "结果",
             "submissions_summary_0": "{{start_date}}至{{end_date}}间共有<s>{{count}}份参赛作品</s>。",
             "votes_cast_count_0": "{{vote_start_date}}至{{vote_end_date}}期间共有<s>{{count}}票</s>被投出。",
@@ -546,8 +546,8 @@
                 "not_open_yet": "本比赛参赛时间尚未结束。评分将于{{start_date}}开始。",
                 "owner_message": "无法为自己的作品打分。其他参赛者才能为你的作品打分。",
                 "unavailable_to_rate": "必须参赛才能对其他参赛者评分，目前你只能对此作品写评论。",
-                "sign_up_to_rate": "<a>登录并参赛</a>以给作品打分与留言。",
-                "sign_up_to_vote": "<a>登录并参赛</a>以给作品投票与留言。",
+                "sign_up_to_rate": "<a>注册 itch.io 账户</a>以评分和留言。",
+                "sign_up_to_vote": "<a>注册 itch.io 账户</a>以投票和留言。",
                 "participate_to_rate_message": "<a>登录</a>以给作品留言，但是进行评分还需要参赛。",
                 "you_will_be_able_to_rate_if_you_submit": "参赛即可评分。",
                 "other_participants_can_rate": "其他参赛者可以对你的作品打分。",
@@ -609,9 +609,9 @@
             "view_results": "查看结果",
             "view_entries_0": "查看{{count}}个参赛作品",
             "countdown": {
-                "starts_in": "开始于",
-                "submissions_due_in": "投稿截止于",
-                "voting_ends_in": "投票截止于"
+                "starts_in": "距开始还有",
+                "submissions_due_in": "距投稿截止还有",
+                "voting_ends_in": "距投票截止还有"
             },
             "submission_is_closed_for_voting": "投稿时间已结束，投票正在进行中",
             "you_can_now_rate_entries": "你现在可以从<a>参赛作品页面</a>对作品评分"
@@ -630,7 +630,7 @@
                 "browser_playable": "可在浏览器中游玩"
             },
             "filter": "过滤",
-            "empty_results": "无合条件作品",
+            "empty_results": "无符合条件的作品",
             "rated": "已评价"
         }
     },
@@ -638,9 +638,9 @@
         "header": {
             "game_jams_link": "Game Jam",
             "projects_link": "作品",
-            "payments_link": "购买",
+            "payments_link": "收款",
             "analytics_link": "统计",
-            "payouts_link": "支出",
+            "payouts_link": "提现",
             "sales_bundles_link": "特惠与捆绑包",
             "coop_bundles_link": "合作捆绑包"
         },
@@ -650,7 +650,7 @@
             "views": "浏览",
             "downloads": "下载",
             "followers": "粉丝数",
-            "following": "关注者"
+            "following": "正在关注"
         },
         "follow_itchio": "在 {{twitter}} 和 {{facebook}} 上关注 itch.io",
         "page_title": "创作者总览",
@@ -705,12 +705,12 @@
             "pricing_header": "价格",
             "uploads_header": "上传",
             "upload_files_button": "上传文件",
-            "add_external_file_button": "添加额外文件",
+            "add_external_file_button": "添加外部文件",
             "file_size_limit": "文件大小限制：{{filesize}}。如需额外空间，<a>请与我们联系</a>",
             "content_guidelines_header": "确保每个人都能找到你的页面",
             "content_guidelines_info": "发布作品之前，请查看我们的<a>质量指南</a>",
-            "payment_warning_header": "还没有设置付款方式",
-            "payment_warning_info": "如果你将最低价格设置为0以上，用户将无法下载您的作品。<a>添加付款信息</a>",
+            "payment_warning_header": "你还没有设置收款方式",
+            "payment_warning_info": "如果你将最低价格设置为0以上，用户将无法下载你的作品。<a>编辑账户</a>",
             "cover_uploader": {
                 "confirm_remove": "确定删除封面？",
                 "cover_description": "我们显示你的作品时将会展示此封面。必须提供。（最低尺寸：315x250，推荐尺寸：630x500）",
@@ -764,7 +764,7 @@
                 "free_price_info": "下载者会被要求捐赠，但是依然可以免费下载。",
                 "default_donation_amount_info": "默认捐赠金额",
                 "payment_disabled_info": "此作品将会免费，并且不接受任何捐赠",
-                "suggest_default_price_label": "另外默认价格",
+                "suggest_default_price_label": "建议其他默认价格",
                 "suggested_donation_label": "建议捐赠",
                 "suggested_price_label": "建议售价",
                 "default_price_info": "购买此作品时显示的默认价格",
@@ -775,8 +775,8 @@
                 "play_in_browser_toggle": "该文件将直接在浏览器中运行",
                 "hide_toggle": "隐藏此文件并阻止下载",
                 "demo_toggle": "此文件为试玩版，可免费下载",
-                "preorder_toggle": "此文件供预购者使用",
-                "set_price_toggle": "为此文件设置额外价格",
+                "preorder_toggle": "此文件为预购占位文件",
+                "set_price_toggle": "为此文件单独设置价格",
                 "change_display_name_button": "更改显示名称"
             },
             "community_field_info": "允许在这个作品基础上发文和打造专属社区。",
@@ -794,7 +794,7 @@
             "distribute": "发行",
             "interact": "互动",
             "edit_comments": "编辑评论",
-            "discussion_board": "讨论版",
+            "discussion_board": "讨论板",
             "rewards": "奖励",
             "admins": "管理员",
             "more": "更多"
@@ -941,7 +941,7 @@
             "delete_topic": "删除话题",
             "delete": "删除",
             "report": "举报",
-            "ban": "拉黑…",
+            "ban": "封禁…",
             "view_more_in_thread": "更多",
             "vote_up": "支持",
             "vote_down": "反对",
@@ -1151,8 +1151,8 @@
             "press_access": "媒体支持",
             "privacy": "个人信息",
             "data_export": "个人数据导出",
-            "api_keys": "API 接口",
-            "oauth_applications": "验证器",
+            "api_keys": "API 密钥",
+            "oauth_applications": "OAuth 应用",
             "thirdparty_analytics": "第三方统计",
             "delete_account": "删除此账户"
         },
@@ -1169,7 +1169,7 @@
             "profile_image": "头像",
             "profile_image_description": "显示在你的评论以及互动旁边（需要正方形格式）",
             "display_name": "昵称",
-            "display_name_description": "显示在用户名旁",
+            "display_name_description": "将代替用户名显示，留空则默认使用用户名",
             "website": "个人网页",
             "website_description": "可选：个人网页的网址",
             "twitter_description": "可选：关联X（Twitter）账户",
@@ -1182,7 +1182,7 @@
             "content_description": "管理你看到的内容",
             "show_adult_content": "展示成人内容",
             "disable_animated_gifs": "禁用GIF动画",
-            "disable_autoloading_next_page_when_browsing": "禁用预加载",
+            "disable_autoloading_next_page_when_browsing": "浏览时禁用自动加载下一页",
             "click_to_load_games": "不自动运行HTML5游戏",
             "use_dark_theme": "暗黑主题",
             "profile": "个人资料",
@@ -1190,7 +1190,7 @@
         },
         "email_addresses": {
             "add_email_form": {
-                "additional_email_address_label": "个性化",
+                "additional_email_address_label": "其他邮箱地址",
                 "add_email_button": "添加邮箱地址"
             },
             "additional_emails": {
@@ -1210,7 +1210,7 @@
             "primary_email_description": "我们会往你的主邮箱发送通知。",
             "change_password_instructions": "修改后你必须验证新地址才能下载之前购买的游戏。我们会把验证指示发送给你。在修改之前你还需要输入目前密码。",
             "additional_emails_header": "副邮箱地址",
-            "additional_emails_summary": "我们也会把你购买的游戏的下载链接发送到你的副邮箱地址（例如在这里你可以添加你的PayPal邮箱）。",
+            "additional_emails_summary": "你可以将其他邮箱地址关联到你的 itch.io 账户，以便获取使用这些邮箱购买的内容。例如，你的 PayPal 邮箱可能与常用邮箱不同，这时可以将其添加为副邮箱。",
             "additional_emails_instructions": "你需要验证以添加副邮箱地址。"
         },
         "password": {
@@ -1221,7 +1221,7 @@
             "new_password": "重设密码",
             "password_again": "重复密码",
             "new_password_again": "重复新密码",
-            "updating_your_password_will_cause": "修改密码会使你在另外所有地方退出登录，但是<a>两步验证与API接口</a>依旧可用。",
+            "updating_your_password_will_cause": "修改密码会使你在所有其他浏览器中退出登录，但<a>OAuth 连接与 API 密钥</a>仍然有效。",
             "no_password_service_name": "你目前通过{{service_name}}登录，因此账户无密码。",
             "your_account_currently_doesnt_have_a_password": "你的账户目前无密码。",
             "please_set_a_password_on_your_account": "请设置密码以提升安全性。"

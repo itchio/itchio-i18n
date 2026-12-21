@@ -211,9 +211,9 @@
             "add_to_collection": "Kolleksiyona Ekle"
         },
         "countdown": {
-            "years": "yıllar",
-            "months": "aylar",
-            "days": "günler",
+            "years": "yıl",
+            "months": "ay",
+            "days": "gün",
             "hours": "saat",
             "minutes": "dakika",
             "seconds": "saniye"

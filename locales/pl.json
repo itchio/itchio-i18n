@@ -691,7 +691,7 @@
         "edit_blurb": "Edytuj rekomendację",
         "blurb_author_says": "Słowo od autora {{author}}",
         "remove_confirm": "Czy na pewno chcesz to usunąć z kolekcji",
-        "edit_order": "Edytuj zamówienie"
+        "edit_order": "Edytuj kolejność"
     },
     "browse": {
         "results_count_0": "{{count}} wynik",
