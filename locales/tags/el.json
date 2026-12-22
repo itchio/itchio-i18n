@@ -33,7 +33,7 @@
         "female-protagonist": "Γυναίκα Πρωταγωνιστής",
         "flight": "Πτήση",
         "food": "Φαγητό",
-        "football": "Ποδόσφαιρο",
+        "football": "Αμερικανικό ποδόσφαιρο",
         "forest": "Δάσος",
         "frog": "Βατράχια",
         "funny": "Αστείο",
@@ -219,7 +219,7 @@
         "fps": "FPS",
         "fonts": "Γραμματοσειρές",
         "fmv": "FMV",
-        "flying": "Πτήση",
+        "flying": "Ιπτάμενο",
         "flappy-bird": "Flappy Bird",
         "fishing": "Ψάρεμα",
         "first-person": "Πρώτου προσώπου",
@@ -354,6 +354,9 @@
         "tutorial": "Οδηγός",
         "wav": "WAV",
         "voxel": "Ογκοστοιχείο",
-        "wobbly": "Κουνιστό"
+        "wobbly": "Κουνιστό",
+        "beat-em-up": "Δείρε τους",
+        "boys-love": "Αγάπη Αγοριών",
+        "breakout": "Σπάσιμο τουβλακίων"
     }
 }
