@@ -832,7 +832,12 @@
         "jam_calendar_header": "Jam Deiziadur",
         "page_title": "Game Jams war itch.io",
         "host_a_jam_button": "Herberc'hiañ ur jam",
-        "browse_jams_header": "Merdeiñ ar jams"
+        "browse_jams_header": "Merdeiñ ar jams",
+        "games_created_0": "<s>{{count}} c'hoari</s> a oa bet krouet evit jammoù herberc'hiet war itch.io.",
+        "games_created_1": "<s>{{count}} c'hoari</s> a oa bet krouet evit jammoù herberc'hiet war itch.io.",
+        "games_created_2": "<s>{{count}} c'hoari</s> a oa bet krouet evit jammoù herberc'hiet war itch.io.",
+        "games_created_3": "<s>{{count}} a c'hoarioù</s> a oa bet krouet evit jammoù herberc'hiet war itch.io.",
+        "games_created_4": "<s>{{count}} c'hoari</s> a oa bet krouet evit jammoù herberc'hiet war itch.io."
     },
     "jam": {
         "header": {
