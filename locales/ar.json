@@ -50,7 +50,7 @@
             "skip_to_main_content": "الانتقال إلى المحتوى الرئيس"
         },
         "user_menu": {
-            "explore": "استكشاف",
+            "explore": "استكشف",
             "create": "إنشاء",
             "account": "الحساب",
             "log_out": "تسجيل الخروج",
@@ -770,7 +770,7 @@
             "profile_image_description": "تظهر بجوار اسمك عند إتخاذ إجراء على الموقع (أبعاد مربع)",
             "display_name_description": "الاسم المراد إظهاره بدلاً من اسم المستخدم الخاص بك، اتركه فارغًا ليظهر أسم المستخدم أفتراضيًا",
             "website_description": "عنوان رابط إلكتروني اختياري يتم عرضه على صفحة ملفك الشخصي",
-            "twitter_description": "حساب تويتر ليظهر في ملفك الشخصي",
+            "twitter_description": "حساب تويتر اختياري للعرض على ملفك الشخصي",
             "account_type_description": "كيف سوف تستخدم حسابك",
             "account_type_gamer": "لعب وتحميل الألعاب",
             "account_type_developer": "تطوير ورفع الألعاب",
@@ -846,7 +846,9 @@
             "api_keys": "مفاتيح واجهة برمجة التطبيقات",
             "oauth_applications": "مصادقة التطبيقات",
             "thirdparty_analytics": "تحليلات الطرف الثالث",
-            "delete_account": "حذف الحساب"
+            "delete_account": "حذف الحساب",
+            "security_header": "الأمان",
+            "account_data_header": "الحساب والبيانات"
         },
         "two_factor_auth": {
             "tfa_status": "الحالة:{{tfa_status}}",
@@ -1157,7 +1159,8 @@
         "add_a_blurb": "أضف إعلان",
         "edit_blurb": "تعديل إعلان",
         "blurb_author_says": "الناشر {{author}} يقول",
-        "remove_confirm": "هل أنت متأكد من أنك تريد إزالة هذا من المجموعة"
+        "remove_confirm": "هل أنت متأكد من أنك تريد إزالة هذا من المجموعة",
+        "edit_order": "تعديل الطلب"
     },
     "browse_tags": {
         "page_title": "العلامات الأعلى",
@@ -1323,7 +1326,7 @@
             "payouts_link": "الدّفعات",
             "sales_bundles_link": "الخصومات والحِزم",
             "coop_bundles_link": "الحزم التعاونية",
-            "game_jams_link": "كوم الألعاب",
+            "game_jams_link": "مسابقات الألعاب",
             "analytics_link": "التحليلات"
         },
         "not_a_developer_escape": "خذني إلى موجز الألعاب",
